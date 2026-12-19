@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="termux_wizard_start">راه‌اندازی</string>
+    <string name="termux_wizard_check_auth">بررسی و اعطای مجوز</string>
+    <string name="termux_wizard_start_message">Termux نصب و مجوزدهی شده، اما اکنون اجرا نمی‌شود. برای انجام تنظیمات، Termux باید در پس‌زمینه در حال اجرا باشد.</string>
+    <string name="termux_wizard_start_note">توجه:</string>
+    <string name="termux_wizard_start_note_details">Termux مجوز دارد اما اجرا نمی‌شود. برای ادامهٔ مراحل راه‌اندازی، آن را اجرا کنید.</string>
+    <string name="termux_wizard_start_termux">اجرای Termux</string>
+    <string name="termux_wizard_battery_title">مستثنا کردن از بهینه‌سازی باتری</string>
+    <string name="termux_wizard_battery_message">Termux در حال اجراست. اکنون باید آن را از بهینه‌سازی باتری مستثنا کنید تا بتواند برای مدت طولانی در پس‌زمینه پایدار بماند. قابلیت بهینه‌سازی باتری اندروید ممکن است Termux را در پس‌زمینه ببندد و بر اسکریپت‌ها و سرویس‌ها اثر بگذارد.</string>
+    <string name="termux_wizard_battery_optimize">مستثنا کردن از بهینه‌سازی باتری</string>
+    <string name="termux_wizard_tuna_title">پیکربندی آینهٔ Tuna</string>
+    <string name="termux_wizard_tuna_message">Termux از بهینه‌سازی باتری مستثنا شده است. اکنون برای افزایش سرعت دریافت بسته‌ها، آینهٔ Tuna را پیکربندی کنید. آینهٔ Tuna یک مخزن آینه‌ای در چین است که می‌تواند سرعت دریافت بسته‌های Termux را به‌طور چشمگیری افزایش دهد.</string>
+    <string name="termux_wizard_tuna_config">پیکربندی آینهٔ Tuna</string>
+    <string name="termux_wizard_tuna_skip">رد کردن این مرحله</string>
+    <string name="termux_wizard_python_title">نصب محیط Python</string>
+    <string name="termux_wizard_python_message">آینهٔ Tuna پیکربندی شده است. اکنون باید محیط Python را نصب کنید. Python یک زبان برنامه‌نویسی پرکاربرد است که بسیاری از ابزارهای هوش مصنوعی و اسکریپت‌های خودکارسازی به آن نیاز دارند.</string>
+    <string name="termux_wizard_python_install">نصب Python</string>
+    <string name="termux_wizard_uv_title">نصب مدیر بستهٔ UV</string>
+    <string name="termux_wizard_uv_message">Python نصب شده است. اکنون باید مدیر بستهٔ UV را نصب کنید. UV مدیر بسته و حل‌کنندهٔ وابستگی سریع Python است که می‌تواند جایگزین pip شود و مدیریت وابستگی‌ها را بهبود دهد.</string>
+    <string name="termux_wizard_uv_install">نصب UV</string>
+    <string name="termux_wizard_node_title">نصب محیط Node.js</string>
+    <string name="termux_wizard_node_message">UV نصب شده است. اکنون باید محیط Node.js را نصب کنید. Node.js محیط اجرای JavaScript است که برای اجرای کدهای JavaScript و برنامه‌های وب استفاده می‌شود.</string>
+    <string name="termux_wizard_node_install">نصب Node.js</string>
+    <string name="termux_wizard_success_title">تبریک! محیط Termux به‌طور کامل پیکربندی شد.</string>
+    <string name="termux_wizard_success_message">اکنون می‌توانید از Termux برای عملیات گوناگون خط فرمان استفاده کنید.</string>
+    <string name="termux_wizard_open">باز کردن Termux</string>
+    <string name="shizuku_demo_termux_tuna_skipped">تنظیم آینهٔ Tuna رد شد؛ بعداً می‌توانید آن را در Termux پیکربندی کنید.</string>
+    <string name="permission_level">سطح دسترسی</string>
+    <string name="set_as_current_level">تنظیم به‌عنوان سطح فعلی</string>
+    <string name="current_level_in_use">در حال استفاده</string>
+    <string name="refresh_permission_status">تازه‌سازی وضعیت مجوز</string>
+    <string name="refreshing">در حال تازه‌سازی</string>
+    <string name="basic_permissions">مجوزهای پایه</string>
+    <string name="version_not_supported">در نسخهٔ فعلی پشتیبانی نمی‌شود</string>
+    <string name="status_granted">اعطا شده</string>
+    <string name="status_not_granted">اعطا نشده</string>
+    <string name="accessibility_permission">مجوز دسترس‌پذیری</string>
+    <string name="accessibility_service">سرویس دسترس‌پذیری</string>
+    <string name="admin_permission">مجوز مدیر دستگاه</string>
+    <string name="debug_permission">مجوز اشکال‌زدایی</string>
+    <string name="shizuku_service">سرویس Shizuku</string>
+    <string name="root_permission">مجوز روت</string>
+    <string name="root_access_permission">مجوز دسترسی روت</string>
+    <string name="status_not_installed">نصب نشده</string>
+    <string name="status_not_running">در حال اجرا نیست</string>
+    <string name="status_update_needed">نیازمند به‌روزرسانی</string>
+    <string name="storage_permission">مجوز حافظه</string>
+    <string name="overlay_permission">مجوز نمایش روی برنامه‌های دیگر</string>
+    <string name="battery_optimization">استثنا از بهینه‌سازی باتری</string>
+    <string name="location_permission">مجوز مکان</string>
+    <string name="operit_terminal">ترمینال Operit</string>
+    <string name="root_access_granted">برنامه به دسترسی روت دست یافته است و می‌تواند فرمان‌های دارای امتیاز ویژه را اجرا کند.</string>
+    <string name="device_rooted_request_permission">دستگاه روت شده است؛ برای درخواست مجوزهای برنامه لمس کنید.</string>
+    <string name="device_not_rooted">دستگاه روت نشده است؛ دریافت مجوز روت ممکن نیست.</string>
+    <string name="search_chat_history_hint">جست‌وجو</string>
+    <string name="new_chat">گفتگوی جدید</string>
+    <string name="new_conversation">گفتگوی تازه</string>
+    <string name="exit_edit_mode">خروج از حالت ویرایش</string>
+    <string name="enter_edit_mode">ورود به حالت ویرایش</string>
+    <string name="total">مجموع</string>
+    <string name="total_tokens">مجموع: %1$s</string>
+    <string name="input_tokens">ورودی: %1$s</string>
+    <string name="output_tokens">خروجی: %1$s</string>
+    <string name="context_window">زمینه: %1$s</string>
+    <string name="auto_approve">تأیید خودکار</string>
+    <string name="auto_approve_desc">ابزارهای ایمن بدون پرسش از شما به‌طور خودکار اجرا می‌شوند. برای تنظیم تأیید گروه‌های خاص، به تنظیمات ← مدیریت مجوز ابزارها بروید.</string>
+    <string name="enabled">فعال</string>
+    <string name="ask">پرسیدن از کاربر</string>
+    <string name="ai_planning_mode">جست‌وجوی عمیق</string>
+    <string name="disabled">غیرفعال</string>
+    <string name="termux_not_installed_message">لطفاً ابتدا Termux را نصب کنید.</string>
+    <string name="termux_manual_auth_title">نیاز به اعطای دستی مجوز</string>
+    <string name="termux_manual_auth_message">اعطای خودکار مجوز اجرای فرمان به Termux ممکن نیست. لطفاً مراحل زیر را دنبال کنید:
+
+۱. Termux را باز کنید.
+۲. صفحه را لمس کرده و نگه دارید و «More» را انتخاب کنید.
+۳. گزینهٔ «Settings» را انتخاب کنید.
+۴. «Allow External Apps» را فعال کنید.</string>
+    <string name="termux_storage_permission_message">اعطای خودکار مجوز حافظه به Termux ممکن نیست. موارد زیر را بررسی کنید:
+
+۱. محیط Shell: مطمئن شوید یک Shell فعال مانند ADB یا Root در اختیار دارید. توجه: اگر از Shizuku استفاده می‌کنید، آن را در حالت Root اجرا نکنید.
+۲. نسخهٔ Termux: مطمئن شوید نسخهٔ نصب‌شده، نسخهٔ همراه برنامه یا نسخهٔ Debug از مخزن رسمی GitHub آن است.</string>
+    <string name="termux_all_permissions_granted">مجوزهای Termux با موفقیت اعطا شدند.</string>
+    <string name="termux_app_association_granted">برنامه برای اتصال به Termux مجاز شد.</string>
+    <string name="open_settings">باز کردن تنظیمات</string>
+    <string name="cannot_open_settings">باز کردن تنظیمات ممکن نیست.</string>
+    <string name="text_to_speech_engine_initialized">موتور تبدیل متن به گفتار راه‌اندازی شد.</string>
+    <string name="text_to_speech_not_supported">تبدیل متن به گفتار در این دستگاه پشتیبانی نمی‌شود.</string>
+    <string name="speech_error_model_not_found">مدل گفتار در دارایی‌های برنامه پیدا نشد: %s</string>
+    <string name="speech_error_not_initialized">موتور تشخیص گفتار راه‌اندازی نشده است.</string>
+</resources>
