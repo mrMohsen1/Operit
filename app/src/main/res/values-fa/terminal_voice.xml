@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="terminal_title">شبیه‌ساز ترمینال</string>
+    <string name="terminal_new_session">نشست جدید</string>
+    <string name="terminal_close_session">بستن نشست</string>
+    <string name="terminal_clear_screen">پاک کردن صفحه</string>
+    <string name="terminal_font_size">اندازهٔ قلم</string>
+    <string name="terminal_zoom_in">بزرگ‌نمایی قلم</string>
+    <string name="terminal_zoom_out">کوچک‌نمایی قلم</string>
+    <string name="terminal_copy">کپی</string>
+    <string name="terminal_paste">جای‌گذاری</string>
+    <string name="terminal_select_all">انتخاب همه</string>
+    <string name="terminal_search">جست‌وجو</string>
+    <string name="terminal_settings">تنظیمات</string>
+    <string name="terminal_session">نشست %d</string>
+    <string name="terminal_working_dir">پوشهٔ کاری: %s</string>
+    <string name="terminal_command_history">تاریخچهٔ فرمان‌ها</string>
+    <string name="terminal_no_history">تاریخچهٔ فرمانی وجود ندارد.</string>
+    <string name="terminal_interactive_input">ورودی تعاملی</string>
+    <string name="terminal_input_prompt">لطفاً وارد کنید: %s</string>
+    <string name="terminal_input_confirm">تأیید</string>
+    <string name="terminal_input_cancel">لغو</string>
+    <string name="terminal_execution_error">خطا در اجرای فرمان</string>
+    <string name="terminal_permission_required">مجوز لازم است</string>
+    <string name="terminal_root_access">برای اجرای این فرمان، دسترسی روت لازم است.</string>
+    <string name="terminal_command_not_found">فرمان پیدا نشد.</string>
+    <string name="terminal_process_running">فرایند در حال اجراست...</string>
+    <string name="terminal_process_completed">فرایند به پایان رسید.</string>
+    <string name="terminal_auto_config_title">پیکربندی خودکار ترمینال</string>
+    <string name="terminal_auto_config_desc">شناسایی و پیکربندی خودکار محیط ترمینال</string>
+    <string name="terminal_auto_config_detect">شناسایی محیط</string>
+    <string name="terminal_auto_config_apply">اعمال پیکربندی</string>
+    <string name="terminal_auto_config_reset">بازنشانی پیکربندی</string>
+    <string name="terminal_auto_config_status">وضعیت پیکربندی</string>
+    <string name="terminal_auto_config_completed">پیکربندی کامل شد.</string>
+    <string name="terminal_auto_config_failed">پیکربندی ناموفق بود.</string>
+    <string name="terminal_auto_config_detecting">در حال شناسایی محیط...</string>
+    <string name="terminal_auto_config_applying">در حال اعمال پیکربندی...</string>
+    <string name="terminal_no_n">خیر (N)</string>
+    <string name="terminal_send_custom_input">ارسال ورودی سفارشی</string>
+    <string name="terminal_yes_y">بله (Y)</string>
+    <string name="terminal_environment_setup_description">برای پشتیبانی از افزونه‌های MCP باید محیط‌های NodeJS (pnpm) و pip را در ترمینال پیکربندی کنید. برای ورود به صفحهٔ پیکربندی ترمینال، دکمهٔ زیر را بزنید.</string>
+    <string name="terminal_error_missing_session_name">پارامتر الزامی session_name وارد نشده است.</string>
+    <string name="terminal_error_create_session">خطا در ایجاد یا دریافت نشست ترمینال: %1$s</string>
+    <string name="terminal_error_missing_command">پارامتر الزامی command وارد نشده است.</string>
+    <string name="terminal_error_missing_session_id">پارامتر الزامی session_id وارد نشده است.</string>
+    <string name="terminal_error_session_not_exist">نشست ترمینال «%1$s» وجود ندارد یا بسته شده است.</string>
+    <string name="terminal_error_command_failed">اجرای فرمان ترمینال ناموفق بود.</string>
+    <string name="terminal_error_command_non_zero_exit">فرمان ترمینال با وضعیت خروج غیرصفر پایان یافت (exitCode=%1$d).</string>
+    <string name="terminal_error_execute_command">خطا در اجرای فرمان ترمینال: %1$s</string>
+    <string name="terminal_error_hidden_command_non_zero_exit">فرمان مخفی ترمینال با وضعیت خروج غیرصفر پایان یافت (exitCode=%1$d).</string>
+    <string name="terminal_error_execute_hidden_command">خطا در اجرای فرمان مخفی ترمینال: %1$s</string>
+    <string name="terminal_session_closed">نشست ترمینال «%1$s» با موفقیت بسته شد.</string>
+    <string name="terminal_error_close_session">خطا هنگام بستن نشست ترمینال «%1$s»: %2$s</string>
+    <string name="terminal_error_missing_input_or_control">پارامتر input یا control وارد نشده است (حداقل یکی از آن‌ها الزامی است).</string>
+    <string name="terminal_error_control_requires_input">پارامتر %1$s به ورودی نیاز دارد.</string>
+    <string name="terminal_error_ctrl_input_single_char">وقتی control=ctrl باشد، ورودی باید فقط یک نویسه باشد.</string>
+    <string name="terminal_error_ctrl_input_unsupported">ورودی برای control=ctrl پشتیبانی نمی‌شود: %1$s</string>
+    <string name="terminal_error_unsupported_control">کنترل پشتیبانی نمی‌شود: %1$s</string>
+    <string name="terminal_error_input">نوشتن ورودی در نشست ترمینال ناموفق بود.</string>
+    <string name="terminal_error_input_with_reason">نوشتن ورودی در نشست ترمینال ناموفق بود: %1$s</string>
+    <string name="terminal_error_get_screen">خواندن محتوای فعلی صفحهٔ ترمینال ناموفق بود: %1$s</string>
+    <string name="terminal_input_sent">ورودی به نشست ترمینال «%1$s» ارسال شد (acceptedChars=%2$d)</string>
+    <string name="voice_wakeup_section_title">بیدارباش صوتی</string>
+    <string name="voice_wakeup_always_listen_title">همیشه در حال گوش دادن</string>
+    <string name="voice_wakeup_always_listen_desc">عبارت بیدارباش را در پس‌زمینه تشخیص دهد (نیازمند مجوز میکروفون).</string>
+    <string name="voice_wakeup_phrase_label">عبارت بیدارباش</string>
+    <string name="voice_wakeup_phrase_supporting">مثال: سلام اُپرا</string>
+    <string name="voice_wakeup_regex_title">عبارت منظم (Regex)</string>
+    <string name="voice_wakeup_regex_desc">نتایج تشخیص را با استفاده از یک عبارت منظم تطبیق دهید.</string>
+    <string name="voice_wakeup_mode_label">حالت بیدارباش</string>
+    <string name="voice_wakeup_mode_stt">STT (متن)</string>
+    <string name="voice_wakeup_mode_personal">الگوی شخصی (۳ ضبط)</string>
+    <string name="voice_wakeup_personal_no_templates">هیچ الگویی ضبط نشده است. بیدارباش شخصی در دسترس نیست.</string>
+    <string name="voice_wakeup_personal_configure">ضبط الگوهای بیدارباش شخصی</string>
+    <string name="voice_wakeup_personal_clear">پاک کردن الگوهای شخصی</string>
+    <string name="voice_wakeup_personal_config_dialog_title">تنظیم بیدارباش شخصی</string>
+    <string name="voice_wakeup_personal_config_dialog_desc">عبارت بیدارباش را سه بار بگویید. ویژگی‌های صدای شما برای تشخیص بیدارباش ضبط می‌شود.</string>
+    <string name="voice_wakeup_personal_config_step">تلاش %1$d</string>
+    <string name="voice_wakeup_personal_config_record">ضبط</string>
+    <string name="voice_wakeup_personal_config_recording">در حال ضبط…</string>
+    <string name="voice_wakeup_personal_config_record_done">انجام شد</string>
+    <string name="voice_wakeup_personal_config_save">ذخیره</string>
+    <string name="voice_wakeup_personal_config_cancel">لغو</string>
+    <string name="voice_wakeup_inactivity_timeout_label">مهلت بی‌کاری (ثانیه)</string>
+    <string name="voice_wakeup_inactivity_timeout_supporting">بازه: ۱ تا ۶۰۰</string>
+    <string name="voice_wakeup_greeting_title">صحبت پس از بیدارباش</string>
+    <string name="voice_wakeup_greeting_desc">پیش از شروع گوش دادن، جمله‌ای کوتاه پخش شود.</string>
+    <string name="voice_wakeup_greeting_text_label">جملهٔ خوشامدگویی</string>
+    <string name="voice_wakeup_greeting_text_supporting">مثال: من اینجا هستم</string>
+    <string name="voice_wakeup_create_new_chat_title">ایجاد گفتگوی جدید هنگام بیدارباش</string>
+    <string name="voice_wakeup_create_new_chat_desc">پس از بیدارباش، به‌طور خودکار گفتگوی جدیدی ایجاد شود.</string>
+    <string name="voice_wakeup_auto_new_chat_group_label">گروه پیش‌فرض برای گفتگوهای جدید</string>
+    <string name="voice_wakeup_auto_new_chat_group_supporting">پیش‌فرض: %1$s</string>
+    <string name="voice_keyword_attachments_title">پیوست‌های مبتنی بر کلیدواژهٔ صوتی</string>
+    <string name="voice_keyword_attachments_enabled_title">پیوست خودکار</string>
+    <string name="voice_keyword_attachments_enabled_desc">هنگام تشخیص کلیدواژه‌ها، پیوست‌ها به‌طور خودکار ثبت شوند.</string>
+    <string name="voice_keyword_attachments_screen_title">صفحه‌نمایش</string>
+    <string name="voice_keyword_attachments_screen_desc">تصویر صفحه + OCR</string>
+    <string name="voice_keyword_attachments_screen_keyword_label">کلیدواژه‌های صفحه‌نمایش</string>
+    <string name="voice_keyword_attachments_keyword_supporting">چند کلیدواژه را با | یا , از هم جدا کنید.</string>
+    <string name="voice_keyword_attachments_notifications_title">اعلان‌ها</string>
+    <string name="voice_keyword_attachments_notifications_desc">اعلان‌های فعلی پیوست شوند.</string>
+    <string name="voice_keyword_attachments_notifications_keyword_label">کلیدواژه‌های اعلان</string>
+    <string name="voice_keyword_attachments_location_title">مکان</string>
+    <string name="voice_keyword_attachments_location_desc">مکان فعلی پیوست شود.</string>
+    <string name="voice_keyword_attachments_location_keyword_label">کلیدواژه‌های مکان</string>
+    <string name="voice_keyword_attachments_time_title">زمان</string>
+    <string name="voice_keyword_attachments_time_desc">زمان فعلی پیوست شود.</string>
+    <string name="voice_keyword_attachments_time_keyword_label">کلیدواژه‌های زمان</string>
+    <string name="voice_keyword_attachments_add_title">افزودن</string>
+    <string name="voice_keyword_attachments_add_item_title">افزودن مورد پیوست</string>
+    <string name="voice_keyword_attachments_type_label">نوع</string>
+    <string name="voice_function">صوت</string>
+    <string name="voice_function_desc">قابلیت تعامل صوتی؛ تنظیمات پیام راهنمای دستیار صوتی را سفارشی کنید.</string>
+    <string name="tts_demo">آزمایش تبدیل متن به گفتار</string>
+    <string name="tts_usage_note">توجه: برای استفادهٔ نخست، باید سرویس دسترس‌پذیری را در تنظیمات سیستم فعال کنید.</string>
+    <string name="tts_title">آزمایش تبدیل متن به گفتار</string>
+    <string name="tts_input_text">متن ورودی</string>
+    <string name="tts_input_hint">متنی را برای تبدیل به گفتار وارد کنید.</string>
+    <string name="tts_speech_settings">تنظیمات گفتار</string>
+    <string name="tts_speech_rate">سرعت گفتار: %sx</string>
+    <string name="tts_speech_pitch">زیر و بمی صدا: %sx</string>
+    <string name="tts_play">پخش</string>
+    <string name="tts_play_speech">پخش گفتار</string>
+    <string name="tts_stop">توقف</string>
+    <string name="tts_stop_speech">توقف پخش</string>
+    <string name="tts_engine_initialized">موتور گفتار راه‌اندازی شد.</string>
+    <string name="tts_engine_not_initialized">موتور گفتار راه‌اندازی نشده است.</string>
+    <string name="tts_playing">در حال پخش...</string>
+    <string name="tts_not_playing">در حال پخش نیست</string>
+    <string name="tts_error_details">جزئیات خطا:</string>
+    <string name="tts_debug_info">اطلاعات اشکال‌زدایی:</string>
+    <string name="tts_clear_error_message">پاک کردن پیام خطا</string>
+    <string name="tts_usage_instructions">دستورالعمل استفاده</string>
+    <string name="tts_accessibility_note">توجه: برای استفادهٔ نخست، سرویس دسترس‌پذیری باید در تنظیمات سیستم فعال باشد.</string>
+    <string name="tts_input_empty">لطفاً متنی را برای تبدیل به گفتار وارد کنید.</string>
+    <string name="tts_debug_service_type">نوع سرویس: %s</string>
+    <string name="tts_debug_params">پارامترهای درخواست: متن='%1$s'، سرعت=%2$sx، زیر و بمی=%3$sx</string>
+    <string name="tts_debug_params_with_service">پارامترهای درخواست: متن='%1$s'، سرعت=%2$sx، زیر و بمی=%3$sx
+نوع سرویس: %4$s</string>
+    <string name="tts_init_error_details">روش راه‌اندازی سرویس مقدار false برگرداند، اما هیچ استثنایی رخ نداد.</string>
+    <string name="tts_speak_error_details">سرویس TTS وضعیت ناموفق برگرداند؛ پیکربندی و اتصال شبکه را بررسی کنید.</string>
+    <string name="tts_usage_instructions_content">۱. متن موردنظر برای تبدیل به گفتار را در کادر ورودی بنویسید.
+۲. سرعت گفتار و زیر و بمی صدا را تنظیم کنید.
+۳. برای شروع پخش، دکمهٔ «پخش گفتار» را بزنید.
+۴. برای توقف پخش، دکمهٔ «توقف پخش» را بزنید.
+۵. در صورت بروز خطا، جزئیات خطا و اطلاعات اشکال‌زدایی را مشاهده کنید.
+۶. برای پاک کردن نمایش خطا، از دکمهٔ «پاک کردن پیام خطا» استفاده کنید.</string>
+</resources>
