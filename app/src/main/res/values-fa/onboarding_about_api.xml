@@ -1,0 +1,228 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="model_selector_title">انتخاب پیکربندی مدل</string>
+    <string name="model_selector_toggle">نمایش انتخابگر مدل</string>
+    <string name="model_selector_toggle_desc">برای جابه‌جایی سریع میان پیکربندی‌های مختلف، انتخابگر مدل را در بالای رابط گفتگو نمایش دهید.</string>
+    <string name="avatar_emotion_confused">گیج</string>
+    <string name="avatar_emotion_surprised">متعجب</string>
+    <string name="avatar_mood_angry_name">عصبانی</string>
+    <string name="avatar_mood_happy_name">شاد</string>
+    <string name="avatar_mood_shy_name">خجالتی</string>
+    <string name="avatar_mood_aojiao_name">تسوندِره</string>
+    <string name="avatar_mood_cry_name">گریان</string>
+    <string name="avatar_mood_angry_hint">هنگامی استفاده شود که کاربر توهین‌آمیز، خشمگین، سرزنش‌گر یا به‌شدت ناراضی است یا احساس بی‌عدالتی می‌کند.</string>
+    <string name="avatar_mood_happy_hint">هنگامی استفاده شود که کاربر آشکارا تحسین می‌کند، به هدفی رسیده، هدیه‌ای دریافت کرده یا بسیار خوشحال است.</string>
+    <string name="avatar_mood_shy_hint">هنگامی استفاده شود که کاربر از شخصیت تعریف می‌کند، لحنی عاشقانه دارد یا با حرفی بامزه باعث خجالت شخصیت می‌شود.</string>
+    <string name="avatar_mood_aojiao_hint">هنگامی استفاده شود که کاربر شوخی ملایم یا بحثی دوستانه دارد و شخصیت ابتدا لجبازی می‌کند اما بعد نرم می‌شود.</string>
+    <string name="avatar_mood_cry_hint">هنگامی استفاده شود که کاربر ناراحت، ناامید یا کلافه است، غم خود را بیان می‌کند یا پس از عذرخواهی حالش گرفته می‌شود.</string>
+    <string name="avatar_custom_type_prompt_hint_required">راهنمای پیام نمی‌تواند خالی باشد.</string>
+    <string name="avatar_custom_type_invalid_key">کلید نوع سفارشی فقط می‌تواند شامل حروف کوچک انگلیسی، اعداد، _ یا - باشد و نباید با کلیدهای داخلی تداخل داشته باشد.</string>
+    <string name="avatar_custom_type_duplicate_key">کلید نوع سفارشی از قبل وجود دارد.</string>
+    <string name="avatar_mmd_camera_pitch">زاویهٔ عمودی دوربین MMD (%1$s)</string>
+    <string name="avatar_mmd_camera_yaw">زاویهٔ افقی دوربین MMD (%1$s)</string>
+    <string name="avatar_mmd_camera_distance">فاصلهٔ دوربین MMD (%1$s)</string>
+    <string name="avatar_mmd_orbit_pivot_height">ارتفاع نقطهٔ چرخش دوربین MMD (%1$s)</string>
+    <string name="avatar_gltf_camera_pitch">زاویهٔ عمودی دوربین glTF (%1$s)</string>
+    <string name="avatar_gltf_camera_yaw">زاویهٔ افقی دوربین glTF (%1$s)</string>
+    <string name="avatar_gltf_camera_distance">فاصلهٔ دوربین glTF (%1$s)</string>
+    <string name="avatar_gltf_orbit_pivot_height">ارتفاع نقطهٔ چرخش دوربین glTF (%1$s)</string>
+    <string name="avatar_fbx_camera_pitch">زاویهٔ عمودی دوربین FBX (%1$s)</string>
+    <string name="avatar_fbx_camera_yaw">زاویهٔ افقی دوربین FBX (%1$s)</string>
+    <string name="avatar_fbx_camera_distance">فاصلهٔ دوربین FBX (%1$s)</string>
+    <string name="avatar_fbx_orbit_pivot_height">ارتفاع نقطهٔ چرخش دوربین FBX (%1$s)</string>
+    <string name="avatar_supported_formats_title">قالب‌های پشتیبانی‌شده</string>
+    <string name="avatar_supported_formats_desc">- DragonBones: اسکلت ‎.json + فایل‌های ‎*_tex.json + ‎*_tex.png
+- WebP: یک یا چند فایل ‎.webp
+- MP4: یک یا چند فایل ‎.mp4
+- MMD: مدل ‎.pmx یا ‎.pmd و حرکت‌های اختیاری ‎.vmd
+- glTF: فایل ‎.glb یا ‎.gltf (به‌همراه فایل‌های ‎.bin و بافت‌های ارجاع‌شده در صورت نیاز)
+- FBX: فایل ‎.fbx (بارگذاری مستقیم فقط از منابع خودبسنده پشتیبانی می‌کند)</string>
+    <string name="avatar_import_methods_title">روش‌های وارد کردن</string>
+    <string name="avatar_import_methods_desc">- انتخاب مستقیم فایل: ‎.glb / .gltf / .mp4 / .fbx
+- وارد کردن ZIP: بسته‌های DragonBones، WebP، MP4، MMD، glTF چندفایلی یا FBX دارای بافت‌ها و منابع خارجی</string>
+    <string name="import_structure_guide_tap_to_expand">راهنمای ساختار بستهٔ وارداتی (برای باز کردن لمس کنید)</string>
+    <string name="import_structure_guide_tap_to_collapse">راهنمای ساختار بستهٔ وارداتی (برای جمع کردن لمس کنید)</string>
+    <string name="import_structure_guide_content">این ساختار مربوط به بستهٔ وارداتی است (فایل‌های داخل ZIP یا فایل انتخاب‌شده)، نه حافظهٔ داخلی برنامه.
+
+DragonBones (.zip)
+  my_dragonbones.zip
+    any_folder_name/
+      hero_ske.json
+      hero_tex.json
+      hero_tex.png
+  الزام: نام فایل‌های ske/tex با پسوندهای json/png باید پیشوند یکسانی داشته باشند.
+
+WebP (.zip)
+  my_webp.zip
+    any_folder_name/
+      idle.webp
+      talking.webp
+      happy.webp
+  الزام: دست‌کم یک فایل ‎.webp باید وجود داشته باشد.
+
+MP4
+  روش A (فایل مستقیم):
+    avatar.mp4
+  روش B (.zip):
+    my_mp4.zip
+      any_folder_name/
+        idle.mp4
+        talking.mp4
+        happy.mp4
+  الزام: دست‌کم یک فایل ‎.mp4 باید وجود داشته باشد.
+
+MMD (.zip)
+  my_mmd.zip
+    any_folder_name/
+      character.pmx (یا .pmd)
+      motions/idle.vmd (اختیاری)
+      textures/...
+  الزام: مسیرهای نسبی ارجاع‌شده در PMX/PMD را تغییر ندهید.
+
+glTF
+  روش A (فایل مستقیم):
+    avatar.glb
+  روش B (.zip برای glTF چندفایلی):
+    my_gltf.zip
+      any_folder_name/
+        avatar.gltf
+        avatar.bin
+        textures/...
+  الزام: مسیرهای نسبی ارجاع‌شده در ‎.gltf را تغییر ندهید.
+
+FBX
+  روش A (فایل مستقیم، فقط منابع خودبسنده):
+    avatar.fbx
+  روش B (برای بافت‌ها و منابع خارجی از ‎.zip استفاده کنید):
+    my_fbx.zip
+      any_folder_name/
+        avatar.fbx
+        textures/...
+  الزام: بارگذاری مستقیم ‎.fbx فقط منابع جاسازی‌شده را پشتیبانی می‌کند؛ اگر مدل به بافت یا منبع خارجی ارجاع می‌دهد، مسیرهای نسبی را حفظ کنید و همهٔ فایل‌ها را در ZIP قرار دهید.</string>
+    <string name="enter">ورود</string>
+    <string name="about_avatar_formats">این برنامه از چندین قالب آواتار، از جمله DragonBones، پشتیبانی می‌کند. در ادامه دستورالعمل ساخت و وارد کردن مدل‌ها آمده است.</string>
+    <string name="dragon_bones_renamed">نام DragonBones به LoongBones تغییر کرده و ویرایشگر آنلاین جدیدی نیز منتشر شده است.
+LoongBones از قابلیت‌های حرفه‌ای انیمیشن مانند IK، تغییر شکل مش و اتصال استخوان پشتیبانی می‌کند.</string>
+    <string name="making_models">۱. ساخت مدل‌ها:</string>
+    <string name="making_models_desc">· پیشنهاد می‌شود از ویرایشگر آنلاین جدید استفاده کنید.
+· روش جایگزین: ویرایشگر آفلاین قدیمی نسخهٔ 5.6.3 را از وب‌سایت‌های آرشیو شخص ثالث دریافت کنید.</string>
+    <string name="making_models_desc_general">· می‌توانید از ابزارهای مختلف برای ساخت مدل آواتار استفاده کنید.
+· برای DragonBones، ویرایشگر آنلاین جدید یا ویرایشگر آفلاین قدیمی نسخهٔ 5.6.3 پیشنهاد می‌شود.</string>
+    <string name="exporting_files">۲. خروجی گرفتن از فایل‌ها:</string>
+    <string name="exporting_files_desc">· در هر نسخه‌ای که استفاده می‌کنید، هنگام خروجی گرفتن، قالب JSON و نسخهٔ 5.5 را انتخاب کنید (نسخهٔ فعلی از زمان اجرای 6.0 پشتیبانی نمی‌کند).
+· فایل‌های اصلی خروجی عبارت‌اند از: ‎*_ske.json، ‎*_tex.json و ‎*_tex.png.</string>
+    <string name="exporting_files_desc_general">· دستورالعمل‌های خروجی قالب انتخاب‌شده را دنبال کنید.
+· برای DragonBones هنگام خروجی گرفتن، قالب JSON و نسخهٔ 5.5 را انتخاب کنید (نسخهٔ فعلی از زمان اجرای 6.0 پشتیبانی نمی‌کند).
+· فایل‌های اصلی خروجی عبارت‌اند از: ‎*_ske.json، ‎*_tex.json و ‎*_tex.png.</string>
+    <string name="configuring_interaction">۳. پیکربندی تعامل:</string>
+    <string name="configuring_interaction_desc">· برای ردیابی سر، یک محدودیت IK اضافه کنید و نام استخوان مقصد را «ik_target» بگذارید.
+· انیمیشن idle: مطمئن شوید انیمیشنی با نام «idle» به‌عنوان حالت پایه دارید؛ این انیمیشن به‌طور خودکار تکرار می‌شود.
+· انیمیشن‌های تصادفی: می‌توانید انیمیشن‌هایی مانند blink، shake_head و wag_tail اضافه کنید تا سیستم آن‌ها را به‌صورت تصادفی اجرا کند و حالت‌های حیوان خانگی طبیعی‌تر شود.</string>
+    <string name="packaging_and_importing">۴. بسته‌بندی و وارد کردن:</string>
+    <string name="packaging_and_importing_desc">· سه فایل خروجی را در یک فایل ‎.zip قرار دهید و سپس آن را وارد کنید.</string>
+    <string name="important_tip">نکتهٔ مهم: در صفحهٔ دانلود ویرایشگر قدیمی، پیوندهای دانلود ویندوز و مک جابه‌جا شده‌اند. حتماً پیوند درست را انتخاب کنید.</string>
+    <string name="dragonbones_important_tip">نکتهٔ مهم: در صفحهٔ دانلود ویرایشگر قدیمی، پیوندهای دانلود ویندوز و مک جابه‌جا شده‌اند. حتماً پیوند درست را انتخاب کنید.</string>
+    <string name="download_old_editor">دریافت ویرایشگر قدیمی</string>
+    <string name="visit_online_editor">باز کردن ویرایشگر آنلاین</string>
+    <string name="shizuku_commands">مجوزها</string>
+    <string name="about">درباره</string>
+    <string name="terminal">ترمینال</string>
+    <string name="toolbox">جعبه‌ابزار</string>
+    <string name="mcp">MCP</string>
+    <string name="token_config_title">پیکربندی توکن DeepSeek</string>
+    <string name="character_card_change_title">کارت شخصیت به‌روزرسانی شد</string>
+    <string name="character_card_change_prompt">کارت شخصیت تغییر کرده است. آیا می‌خواهید برای مدیریت گفتگوهای متصل به آن به بخش مدیریت گفتگو بروید؟</string>
+    <string name="go_to_chat_management">رفتن به مدیریت گفتگو</string>
+    <string name="maybe_later">شاید بعداً</string>
+    <string name="export_chat_history">خروجی گرفتن از سابقهٔ گفتگو</string>
+    <string name="import_chat_history">وارد کردن سابقهٔ گفتگو</string>
+    <string name="clear_chat_history">پاک کردن همهٔ سوابق گفتگو</string>
+    <string name="confirm_delete">تأیید حذف</string>
+    <string name="danger_zone">ناحیهٔ خطر</string>
+    <string name="current_chats">در حال حاضر %1$d سابقهٔ گفتگو وجود دارد.</string>
+    <string name="backup_location">فایل‌های پشتیبان در پوشهٔ «Download/Operit» ذخیره می‌شوند.</string>
+    <string name="faq_backup">پرسش‌های متداول</string>
+    <string name="termux_not_installed">Termux نصب نشده است</string>
+    <string name="termux_not_running">Termux اجرا نمی‌شود</string>
+    <string name="termux_command">فرمان Termux</string>
+    <string name="execute_termux_command">اجرای فرمان</string>
+    <string name="termux_result">نتیجهٔ فرمان</string>
+    <string name="install_termux_title">نصب Termux</string>
+    <string name="install_termux_from_store">نصب Termux از فروشگاه برنامه</string>
+    <string name="install_bundled_termux">نصب نسخهٔ همراه برنامه</string>
+    <string name="installing_bundled_termux">در حال نصب نسخهٔ همراه Termux؛ لطفاً مجوز نصب را اعطا کنید.</string>
+    <string name="install_termux_failed">نصب Termux ناموفق بود</string>
+    <string name="open_termux">باز کردن Termux</string>
+    <string name="termux_setup_guide">راهنمای راه‌اندازی Termux</string>
+    <string name="about_title">دربارهٔ Operit AI</string>
+    <string name="about_version">نسخه: %1$s</string>
+    <string name="about_description">Operit AI یک برنامهٔ دستیار هوشمند است که به کاربران کمک می‌کند کارهای دستگاه خود را کارآمدتر انجام دهند و قابلیت‌هایی مانند تحلیل رابط کاربری و گفتگو را فراهم می‌کند.</string>
+    <string name="about_developer">توسعه‌دهنده: &lt;a href="https://github.com/AAswordman"&gt;AAswordman&lt;/a&gt;</string>
+    <string name="about_contact">تماس با ما: aaswordsman@foxmail.com</string>
+    <string name="about_website">&lt;a href="https://github.com/AAswordman/Operit"&gt;GitHub: https://github.com/AAswordman/Operit&lt;/a&gt;</string>
+    <string name="about_copyright">© ۲۰۲۵ - ۲۰۲۶ Operit. تمامی حقوق محفوظ است.</string>
+    <string name="star_on_github">دادن ستاره در GitHub</string>
+    <string name="update_log">گزارش تغییرات</string>
+    <string name="app_logo_description">نشان برنامه</string>
+    <string name="github_star_description">ستارهٔ GitHub</string>
+    <string name="configure_ai">پیکربندی API هوش مصنوعی</string>
+    <string name="api_endpoint">نشانی API</string>
+    <string name="api_key">کلید API</string>
+    <string name="save_and_start">ذخیره و شروع گفتگو</string>
+    <string name="ai_chat">گفتگوی هوش مصنوعی</string>
+    <string name="start_chat_hint">گفتگوی جدیدی را شروع کنید. برای دریافت پاسخ هوش مصنوعی، پرسش خود را وارد کنید.</string>
+    <string name="enter_question">پرسش خود را وارد کنید</string>
+    <string name="send">ارسال</string>
+    <string name="ai_response_placeholder">این یک پاسخ شبیه‌سازی‌شده از هوش مصنوعی است. در برنامهٔ واقعی، فراخوانی API هوش مصنوعی در این بخش انجام می‌شود.</string>
+    <string name="network_unavailable">اتصال شبکه در دسترس نیست؛ تنظیمات شبکه را بررسی کنید.</string>
+    <string name="network_status">وضعیت شبکه: %1$s</string>
+    <string name="network_status_label">وضعیت شبکه</string>
+    <string name="config_title">دستیار هوشمند Operit</string>
+    <string name="config_description">از کلید API سرویس DeepSeek استفاده کنید یا یک سرویس مدل دیگر را پیکربندی کنید.</string>
+    <string name="config_api_key_label">کلید API</string>
+    <string name="config_api_key_placeholder">کلید API سرویس DeepSeek</string>
+    <string name="config_save_button">تأیید و ذخیره</string>
+    <string name="config_get_token">دریافت کلید API سرویس DeepSeek</string>
+    <string name="config_saving">در حال ذخیره...</string>
+    <string name="config_api_key_invalid_format">قالب کلید API سرویس DeepSeek نادرست است. فقط از حروف، اعداد و نمادهای ASCII استفاده کنید و فاصله یا نویسهٔ نامرئی وارد نکنید.</string>
+    <string name="config_use_free">استفاده از کلیدهای رایگان مشارکت‌کنندگان</string>
+    <string name="config_custom">پیکربندی مدل دیگر</string>
+    <string name="config_free_usage_exceeded">سهمیهٔ رایگان روزانه به پایان رسیده است.</string>
+    <string name="onboarding_config_not_found">پیکربندی مدل انتخاب‌شده دیگر وجود ندارد. مدل دیگری انتخاب کنید.</string>
+    <string name="onboarding_config_provider_missing">ارائه‌دهندهٔ سرویس مدل را انتخاب کنید.</string>
+    <string name="onboarding_config_provider_unavailable">ارائه‌دهندهٔ سرویس مدل انتخاب‌شده در دسترس نیست. گزینهٔ دیگری انتخاب کنید.</string>
+    <string name="onboarding_config_endpoint_invalid">یک نشانی معتبر HTTP یا HTTPS برای API وارد کنید.</string>
+    <string name="onboarding_config_model_missing">یک مدل برای گفتگو انتخاب یا وارد کنید.</string>
+    <string name="onboarding_config_api_key_missing">این سرویس مدل به کلید API نیاز دارد.</string>
+    <string name="onboarding_config_api_key_invalid">قالب کلید API یا مجموعه‌کلیدها نادرست است. آن را بررسی و دوباره تلاش کنید.</string>
+    <string name="one_click_config_title">پیکربندی یک‌مرحله‌ای</string>
+    <string name="one_click_config_loading">در حال بارگذاری پیکربندی...</string>
+    <string name="one_click_config_retry">تلاش دوباره برای دریافت کلید</string>
+    <string name="one_click_config_login_prompt">لطفاً وارد شوید یا ثبت‌نام کنید.</string>
+    <string name="one_click_config_info_text">ابتدا وارد شوید یا ثبت‌نام کنید؛ پس از ورود، سیستم به‌طور خودکار کلید API را دریافت می‌کند.</string>
+    <string name="one_click_config_getting_key">در حال دریافت کلید API...</string>
+    <string name="token_info_title">دریافت توکن API سرویس DeepSeek</string>
+    <string name="token_info_content">به وب‌سایت API سرویس DeepSeek هدایت می‌شوید. دسترسی DeepSeek را به این دلیل یکپارچه کرده‌ایم که آن را از نظر هزینه و عملکرد گزینه‌ای مقرون‌به‌صرفه می‌دانیم؛ این سرویس عملکرد قدرتمند، تخفیف‌های مختلف و کش دیسکی برای کاهش هزینهٔ استفاده دارد.
+
+دسترسی API و پیکربندی توکن ارتباطی با توسعه‌دهندگان برنامه ندارد. ما در این زمینه خدماتی ارائه نمی‌کنیم و درآمدی نیز کسب نمی‌کنیم.
+
+برای نخستین بار، پیشنهاد می‌کنیم استفاده از توکن را با مقدار کمی شروع کنید؛ معمولاً همین مقدار کافی است.</string>
+    <string name="token_info_cancel">لغو</string>
+    <string name="token_info_confirm">دریافت توکن</string>
+    <string name="free_usage_title">تأیید استفاده از منابع رایگان</string>
+    <string name="free_usage_message_1">لطفاً با صرفه‌جویی استفاده کنید؛ منابع ما محدود است.</string>
+    <string name="free_usage_message_2">لطفاً از کلیدهای مشارکت‌کنندگان بیش از حد استفاده نکنید؛ نویسنده هم هزینه‌هایی دارد T_T</string>
+    <string name="free_usage_message_3">منابع ما محدود است؛ لطفاً ملاحظه کنید.</string>
+    <string name="free_usage_message_4">هر بار استفادهٔ رایگان ارزشمند است؛ قدر هر فرصت را بدانید.</string>
+    <string name="free_usage_message_5">بودجهٔ ما دارد گریه می‌کند؛ لطفاً با ملایمت استفاده کنید.</string>
+    <string name="free_usage_counter">سهمیهٔ رایگان روزانه: %1$d بار استفاده شده، %2$d بار باقی مانده
+وضعیت رایگان تا زمان خروج از برنامه ادامه دارد.</string>
+    <string name="free_usage_cancel">لغو</string>
+    <string name="free_usage_confirm">تأیید استفاده</string>
+    <string name="free_usage_depleted">محدودیت استفاده به پایان رسیده است</string>
+    <string name="free_usage_tip">لطفاً فردا دوباره تلاش کنید یا از کلید API خودتان استفاده کنید.</string>
+    <string name="free_usage_wait_days">لطفاً %1$d روز برای استفادهٔ دوباره صبر کنید~</string>
+    <string name="free_usage_used_today">سهمیهٔ رایگان امروز تمام شد QAQ</string>
+    <string name="free_usage_next_available">دسترسی بعدی: %1$s (صبوری فضیلت است~)</string>
+    <string name="free_usage_interval_tip">برای جلوگیری از ورشکستگی توسعه‌دهنده، زمان انتظار پس از هر بار استفاده دو برابر می‌شود~</string>
+</resources>
