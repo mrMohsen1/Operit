@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="long_press_to_manage">برای مدیریت، لمس طولانی کنید.</string>
+    <string name="edit_title_desc">ویرایش عنوان</string>
+    <string name="reorder">تغییر ترتیب</string>
+    <string name="choose_delete_method">روش حذف را انتخاب کنید:</string>
+    <string name="swipe_hint">برای ویرایش یا حذف، به چپ یا راست بکشید (برای پنهان کردن لمس کنید).</string>
+    <string name="long_press_manage">برای مدیریت، لمس طولانی کنید.</string>
+    <string name="layout_adjustment">تنظیم چیدمان</string>
+    <string name="layout_adjustment_subtitle">تنظیم موقعیت و حاشیهٔ عناصر رابط کاربری</string>
+    <string name="headers_configured_count">%1$d مورد پیکربندی شده</string>
+    <string name="layout_adjustment_settings_title">تنظیمات چیدمان</string>
+    <string name="layout_adjustment_description">موقعیت و فاصلهٔ عناصر رابط کاربری را برای شخصی‌سازی تجربهٔ خود تنظیم کنید.</string>
+    <string name="chat_settings_bar_section">نوار تنظیمات گفتگو</string>
+    <string name="chat_settings_bar_right_margin">حاشیهٔ سمت راست</string>
+    <string name="chat_settings_bar_right_margin_desc">فاصلهٔ دکمهٔ تنظیمات گفتگو تا لبهٔ راست صفحه را برحسب dp تنظیم کنید.</string>
+    <string name="chat_settings_button_end_padding">فاصلهٔ انتهایی دکمهٔ تنظیمات گفتگو</string>
+    <string name="chat_settings_button_end_padding_desc">فاصلهٔ دکمهٔ تنظیمات گفتگو تا لبهٔ راست صفحه را برحسب dp تنظیم کنید.</string>
+    <string name="chat_area_horizontal_padding">فاصلهٔ افقی ناحیهٔ گفتگو</string>
+    <string name="chat_area_horizontal_padding_desc">فاصلهٔ ناحیهٔ پیام‌ها تا لبه‌های چپ و راست صفحه را تنظیم کنید.</string>
+    <string name="global_text_line_height_multiplier">ضریب ارتفاع خط Markdown هوش مصنوعی</string>
+    <string name="global_text_line_height_multiplier_desc">ضریب ارتفاع خط محتوای Markdown پاسخ هوش مصنوعی را تنظیم کنید.</string>
+    <string name="global_text_letter_spacing">فاصلهٔ حروف Markdown هوش مصنوعی</string>
+    <string name="global_text_letter_spacing_desc">فاصلهٔ بین حروف محتوای Markdown پاسخ هوش مصنوعی را تنظیم کنید.</string>
+    <string name="global_text_paragraph_spacing">فاصلهٔ پاراگراف‌های Markdown هوش مصنوعی</string>
+    <string name="global_text_paragraph_spacing_desc">فاصلهٔ اضافی بین پاراگراف‌های Markdown پاسخ هوش مصنوعی را تنظیم کنید.</string>
+    <string name="layout_adjustment_preview_title">پیش‌نمایش Markdown هوش مصنوعی</string>
+    <string name="layout_adjustment_preview_desc">نمونهٔ زیر فاصلهٔ خطوط، فاصلهٔ حروف و فاصلهٔ پاراگراف‌های Markdown هوش مصنوعی را مطابق تنظیمات ذخیره‌شده نشان می‌دهد. فاصلهٔ بین سه پاراگراف اول، تغییرات فاصلهٔ پاراگراف را مستقیماً نمایش می‌دهد.</string>
+    <string name="layout_adjustment_preview_plain_text">این یک پیش‌نمایش متن ساده است. می‌توانید فاصلهٔ حروف و تراکم خطوط را مشاهده کنید.</string>
+    <string name="layout_adjustment_preview_markdown">پاراگراف اول: از این بخش برای مشاهدهٔ فاصلهٔ خطوط متن و فاصلهٔ حروف استفاده کنید.
+
+پاراگراف دوم: این پاراگراف برای سنجش فاصلهٔ بین پاراگراف‌ها قرار داده شده است.
+
+پاراگراف سوم: با تنظیم فاصلهٔ پاراگراف، فاصلهٔ بالای این خط باید بلافاصله تغییر کند.
+
+- مورد اول فهرست Markdown هوش مصنوعی
+- مورد دوم فهرست Markdown هوش مصنوعی</string>
+    <string name="current_value">مقدار فعلی</string>
+    <string name="closer_to_edge">نزدیک‌تر به لبه</string>
+    <string name="farther_from_edge">دورتر از لبه</string>
+    <string name="invalid_value_range">مقدار نامعتبر است. عددی بین %1$.1f و %2$.1f وارد کنید.</string>
+    <string name="reset_to_default">بازنشانی به پیش‌فرض</string>
+    <string name="layout_reset_settings">بازنشانی تنظیمات چیدمان</string>
+    <string name="layout_reset_settings_desc">همهٔ تنظیمات چیدمان را به مقادیر پیش‌فرض بازگردانید.</string>
+    <string name="clear_cookies_dialog_title">کوکی‌ها پاک شوند؟</string>
+    <string name="clear_cookies_dialog_message">این کار کوکی‌های ذخیره‌شده توسط ابزارهای جست‌وجو، بستهٔ مرورگر و مرورگر داخلی را پاک می‌کند. ممکن است لازم باشد دوباره در صفحه‌های بازشده وارد شوید.</string>
+    <string name="clear_cookies_confirm">پاک کردن</string>
+    <string name="clear_cookies_success">کوکی‌ها پاک شدند.</string>
+    <string name="clear_cookies_failed">پاک کردن کوکی‌ها ناموفق بود.</string>
+    <string name="screen_title_performance_monitor">پایش عملکرد</string>
+    <string name="perf_tab_cpu">پردازنده</string>
+    <string name="perf_tab_memory">حافظه</string>
+    <string name="perf_tab_network">شبکه</string>
+    <string name="perf_action_pause">مکث نمونه‌برداری</string>
+    <string name="perf_action_resume">ادامهٔ نمونه‌برداری</string>
+    <string name="perf_kind_app">برنامه</string>
+    <string name="perf_kind_plugin">افزونه‌ها</string>
+    <string name="perf_kind_terminal">ترمینال‌ها</string>
+    <string name="perf_kind_device">دستگاه</string>
+    <string name="perf_cpu_device">پردازندهٔ دستگاه</string>
+    <string name="perf_cpu_cores">%1$d هسته</string>
+    <string name="perf_memory_device">حافظهٔ دستگاه</string>
+    <string name="perf_memory_available">%1$s در دسترس</string>
+    <string name="perf_memory_metric_note">معیارهای حافظه: برنامه = PSS، افزونه‌ها = heap مربوط به QuickJS، ترمینال‌ها = RSS درخت فرایند نشست.</string>
+    <string name="perf_network_rx">دریافت</string>
+    <string name="perf_network_tx">ارسال</string>
+    <string name="perf_network_note">افزونه‌ها و ترمینال‌ها از UID سیستمی برنامه به‌صورت مشترک استفاده می‌کنند؛ بنابراین ترافیک آن‌ها زیرمجموعهٔ برنامه شمرده می‌شود و جداگانه قابل‌اندازه‌گیری نیست.</string>
+    <string name="perf_network_unavailable">شمارنده‌های ترافیک در این کرنل در دسترس نیستند؛ تحلیل شبکه غیرفعال است.</string>
+    <string name="perf_sampling_hint">در حال نمونه‌برداری، لطفاً صبر کنید…</string>
+    <string name="token_stats_lifetime_total">مصرف تجمعی</string>
+    <string name="token_stats_lifetime_models">مدل‌های استفاده‌شده به‌صورت تجمعی</string>
+    <string name="token_stats_lifetime_model_value">%1$s توکن · %2$d%%</string>
+    <string name="token_stats_tokens_total">مجموع توکن‌ها</string>
+    <string name="token_stats_rate_default_hint">برآورد پیش‌فرض: ۱ دلار آمریکا = %1$s یوان (به‌صورت دستی تنظیم نشده است)</string>
+    <string name="token_stats_rate_applied_hint">تبدیل‌شده با نرخ ۱ دلار آمریکا = %1$s یوان</string>
+    <string name="token_stats_rate_invalid">نرخ باید عددی مثبت و متناهی باشد.</string>
+    <string name="token_stats_rate_summary">۱ دلار آمریکا = %1$s یوان</string>
+    <string name="token_stats_rate_input_prefix">۱ دلار آمریکا =</string>
+    <string name="token_stats_rate_estimated">برآورد پیش‌فرض</string>
+    <string name="token_stats_rate_manual">نرخ دستی</string>
+    <string name="token_stats_rate_edit">ویرایش نرخ ارز</string>
+    <string name="token_stats_unknown_cost">هزینهٔ %1$d درخواست نامشخص است.</string>
+    <string name="token_stats_unknown_parts">داده‌های %1$d درخواست تا حدی نامشخص است.</string>
+    <string name="token_stats_request_count_compact">%1$s درخواست</string>
+    <string name="token_stats_unknown_part_suffix">نامشخص %1$d</string>
+    <string name="token_stats_token_uncached">ورودی بدون کش</string>
+    <string name="token_stats_token_cached">خوانده‌شده از کش</string>
+    <string name="token_stats_cache_rate">نرخ کش</string>
+    <string name="token_stats_token_output">خروجی</string>
+    <string name="token_stats_date_range">بازهٔ تاریخ</string>
+    <string name="token_stats_range_analysis">تحلیل بازه</string>
+    <string name="token_stats_period_overview">نمای کلی دوره</string>
+    <string name="token_stats_composition">ترکیب توکن‌ها</string>
+    <string name="token_stats_model_show_all">نمایش همه (%1$d)</string>
+    <string name="token_stats_model_collapse">جمع کردن</string>
+    <string name="token_stats_filters">فیلترها</string>
+    <string name="token_stats_trends">تحلیل روند</string>
+    <string name="token_stats_settings">تنظیمات آمار</string>
+    <string name="token_stats_custom_range_confirm">تأیید</string>
+    <string name="token_stats_custom_range_invalid">تاریخ پایان باید پس از تاریخ شروع باشد.</string>
+    <string name="token_stats_custom_range_too_long">بازهٔ سفارشی نباید بیش از ۳ سال باشد.</string>
+    <string name="token_stats_filter_all_models">همهٔ مدل‌ها</string>
+    <string name="token_stats_filter_models_count">%1$d مدل</string>
+    <string name="token_stats_filter_model_label">مدل: %1$s</string>
+    <string name="token_stats_currency">ارز کل</string>
+    <string name="token_stats_currency_cny">یوان چین</string>
+    <string name="token_stats_currency_usd">دلار آمریکا</string>
+    <string name="token_stats_chart_cost">روند هزینه</string>
+    <string name="token_stats_chart_requests">روند درخواست‌ها</string>
+    <string name="token_stats_chart_tokens">روند توکن‌ها</string>
+    <string name="token_stats_metric_cost">هزینه</string>
+    <string name="token_stats_metric_requests">درخواست‌ها</string>
+    <string name="token_stats_metric_tokens">توکن</string>
+    <string name="token_stats_no_data_in_range">در این بازه داده‌ای وجود ندارد.</string>
+    <string name="token_stats_empty">هنوز آماری وجود ندارد.</string>
+    <string name="token_stats_empty_hint">آمار فراخوانی مدل‌ها در اینجا نمایش داده خواهد شد.</string>
+    <string name="token_stats_load_failed">بارگذاری آمار ناموفق بود. دوباره تلاش کنید.</string>
+    <string name="token_stats_retry">تلاش دوباره</string>
+    <string name="token_stats_model_count">%1$d مدل</string>
+    <string name="token_stats_configuration_count">%1$d پیکربندی</string>
+    <string name="token_stats_model_expand">گسترش یا جمع کردن جزئیات</string>
+    <string name="token_stats_pricing_configuration">قیمت پیکربندی</string>
+    <string name="token_stats_pricing_model">قیمت مدل</string>
+    <string name="token_stats_price_label">قیمت</string>
+    <string name="token_stats_unknown_pricing">قیمت‌گذاری نامشخص</string>
+    <string name="token_stats_config_deleted">پیکربندی حذف‌شده</string>
+    <string name="token_stats_pricing_edit">ویرایش قیمت جایگزین</string>
+    <string name="token_stats_pricing_delete">حذف</string>
+    <string name="token_stats_pricing_input">قیمت ورودی (به‌ازای هر یک میلیون)</string>
+    <string name="token_stats_pricing_cached">قیمت خواندن از کش (به‌ازای هر یک میلیون)</string>
+    <string name="token_stats_pricing_cache_write">قیمت نوشتن در کش (به‌ازای هر یک میلیون)</string>
+    <string name="token_stats_pricing_output">قیمت خروجی (به‌ازای هر یک میلیون)</string>
+    <string name="token_stats_pricing_per_request">قیمت هر درخواست</string>
+    <string name="token_stats_pricing_save_failed">ذخیرهٔ قیمت جایگزین ناموفق بود.</string>
+    <string name="token_stats_pricing_delete_failed">حذف قیمت جایگزین ناموفق بود.</string>
+    <string name="token_stats_chart_prev_bucket">بازهٔ زمانی قبلی</string>
+    <string name="token_stats_chart_next_bucket">بازهٔ زمانی بعدی</string>
+    <string name="token_stats_chart_bucket_of">بازهٔ %1$d از %2$d</string>
+    <string name="token_stats_chart_summary">%1$s، %2$s، %3$s، مجموع %4$s</string>
+</resources>
