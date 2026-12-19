@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="emoticon_terrible">افتضاح</string>
+    <string name="emoticon_fury">خشم</string>
+    <string name="emoticon_sad">غمگین</string>
+    <string name="emoticon_sorrow">اندوهگین</string>
+    <string name="emoticon_depressed">افسرده</string>
+    <string name="emoticon_gloomy">دلگیر</string>
+    <string name="emoticon_cry">گریه</string>
+    <string name="emoticon_shy">خجالتی</string>
+    <string name="emoticon_shyness">خجالت</string>
+    <string name="emoticon_blush">سرخ‌شدن از خجالت</string>
+    <string name="emoticon_embarrassed">شرمنده</string>
+    <string name="autoglm_task_complete">✅ کار انجام شد: %1$s</string>
+    <string name="autoglm_thinking_process">💭 فرایند تفکر:</string>
+    <string name="autoglm_execute_action">🎯 اجرای عملیات:</string>
+    <string name="version_update">به‌روزرسانی نسخه</string>
+    <string name="chatgpt_parse_error">تجزیهٔ قالب ChatGPT ناموفق بود: %1$s</string>
+    <string name="chatgpt_import_from">وارد کردن از ChatGPT</string>
+    <string name="uiautomation_execute">اجرا</string>
+    <string name="uiautomation_complete">تکمیل</string>
+    <string name="message_list_empty">فهرست پیام‌ها نمی‌تواند خالی باشد.</string>
+    <string name="image_capture_failed">گرفتن تصویر ناموفق بود: %1$s</string>
+    <string name="stream_markdown_demo">بسیار خوب؛ هر زمان پرسشی داشتید یا به کمک نیاز داشتید، با من تماس بگیرید.
+
+
+</string>
+    <string name="stream_markdown_rendering">در حال رندر جریانی</string>
+    <string name="graph_start_node_not_exist">گرهٔ آغاز «%1$s» وجود ندارد.</string>
+    <string name="graph_end_node_not_exist">گرهٔ پایان «%1$s» وجود ندارد.</string>
+    <string name="stream_tag_required">تعیین برچسب الزامی است.</string>
+    <string name="stream_data_required">جریان داده باید مشخص شود.</string>
+    <string name="deepseek_request_body">بدنهٔ درخواست نهایی حالت استدلال DeepSeek:</string>
+    <string name="admin_shell_permission">برای اجرای عملیات سیستمی، مجوز مدیر دستگاه لازم است.</string>
+    <string name="virtual_display_not_ready">نمایشگر مجازی Shower آماده نیست.</string>
+    <string name="xml_content">محتوای XML</string>
+    <string name="browser_preview">پیش‌نمایش مرورگر</string>
+    <string name="edittext_empty">فیلد متن نمی‌تواند خالی باشد.</string>
+    <string name="merge_config">ادغام پیکربندی</string>
+    <string name="character">کاراکتر</string>
+    <string name="config_bound_to_character_card">پیکربندی به کارت شخصیت متصل است.</string>
+    <string name="character_card_model_switch_confirm_title">تغییر مدل متصل به کارت شخصیت</string>
+    <string name="character_card_model_switch_confirm_message">این کارت شخصیت اکنون به یک مدل گفتگو متصل است. ادامه دادن، اتصال مدل این کارت شخصیت را به‌روزرسانی می‌کند و پیکربندی سراسری مدل گفتگو را تغییر نمی‌دهد.</string>
+    <string name="character_card_model_switch_confirm_action">تأیید تغییر</string>
+    <string name="character_card_memory_switch_confirm_title">تغییر پیکربندی حافظهٔ متصل به کارت شخصیت</string>
+    <string name="character_card_memory_switch_confirm_message">این کارت شخصیت اکنون به یک پیکربندی حافظه متصل است. ادامه دادن، اتصال حافظهٔ این کارت شخصیت را به‌روزرسانی می‌کند و پیکربندی سراسری حافظه را تغییر نمی‌دهد.</string>
+    <string name="character_card_memory_switch_confirm_action">تأیید تغییر</string>
+    <string name="import_key_suffix">کلید واردسازی %1$s</string>
+    <string name="custom_parameters">پارامترهای سفارشی</string>
+    <string name="filediff_tool_result">نتیجهٔ اجرای ابزار</string>
+    <string name="ffmpeg_use_template">استفاده از این قالب</string>
+    <string name="filelist_go_back">بازگشت به پوشهٔ والد</string>
+    <string name="thinking_mode_active">حالت تفکر فعال شد.</string>
+    <string name="ai_planning_active">حالت برنامه‌ریزی هوش مصنوعی فعال شد.</string>
+    <string name="auto_approve_active">تأیید خودکار فعال شد.</string>
+    <string name="thinking_settings">تفکر</string>
+    <string name="thinking_settings_desc">مدیریت حالت تفکر</string>
+    <string name="thinking_settings_active_count">%1$d مورد فعال</string>
+    <string name="thinking_type_off">خاموش</string>
+    <string name="thinking_type_mode">حالت</string>
+    <string name="thinking_quality">شدت تفکر</string>
+    <string name="thinking_quality_desc">فقط در حالت تفکر مؤثر است. مقادیر قابل‌انتخاب از نگاشت واقعی مدل و ارائه‌دهندهٔ فعلی پیروی می‌کنند.</string>
+    <string name="prompt">پیام راهنما</string>
+    <string name="prompt_desc">یک پیام راهنمای پیکربندی‌شده را از اینجا انتخاب کنید یا برای ایجاد و ویرایش پیام‌ها، گزینهٔ مدیریت پیکربندی را در پایین لمس کنید.</string>
+    <string name="memory">حافظه</string>
+    <string name="long_pasted_text_to_file">تبدیل متن طولانی جای‌گذاری‌شده به فایل</string>
+    <string name="long_pasted_text_to_file_desc">متن جای‌گذاری‌شده‌ای که از حد تعیین‌شده طولانی‌تر باشد، به‌صورت پیوست متنی اضافه می‌شود.</string>
+    <string name="long_pasted_text_threshold">حد تبدیل</string>
+    <string name="long_pasted_text_threshold_desc">متن‌های طولانی‌تر از این تعداد نویسه به فایل تبدیل می‌شوند.</string>
+    <string name="long_pasted_text_threshold_unit">نویسه</string>
+    <string name="chat_message_variant_counter">%1$d/%2$d</string>
+    <string name="chat_prefill_check_file">لطفاً نگاهی به این فایل بیندازید.</string>
+    <string name="workspace_unknown_error">خطای ناشناخته</string>
+    <string name="workspace_suggestion_search_first">برای درک وضعیت فعلی پروژه، پیشنهاد می‌شود ابتدا بر اساس هدف کاربر از ابزار grep_context برای یافتن فایل‌های مرتبط و از grep_code برای جست‌وجوی الگوهای دقیق کد استفاده کنید و سپس تغییرات را انجام دهید.</string>
+    <string name="workspace_suggestion_separate_files">کدهای HTML، CSS و JavaScript را در فایل‌های جداگانه ذخیره کنید.</string>
+    <string name="workspace_suggestion_create_folders">اگر پروژه پیچیده است، پوشه‌های js و css بسازید و کد را در چند فایل جداگانه قرار دهید.</string>
+    <string name="workspace_no_suggestions">پیشنهادی وجود ندارد.</string>
+    <string name="workspace_error_get_suggestions">هنگام دریافت پیشنهادها استثنا رخ داد: %1$s</string>
+    <string name="workspace_first_load">نخستین بارگذاری فضای کاری:
+%1$s</string>
+    <string name="workspace_no_changes">ساختار فضای کاری تغییری نکرده است.
+
+%1$s</string>
+    <string name="workspace_structure_changes">تغییرات ساختار فضای کاری:
+</string>
+    <string name="workspace_added_files">افزوده‌شده:
+</string>
+    <string name="workspace_modified_files">ویرایش‌شده:
+</string>
+    <string name="workspace_deleted_files">حذف‌شده:
+</string>
+    <string name="workspace_current_structure">
+ساختار کامل فعلی:
+</string>
+    <string name="workspace_not_exists_or_not_dir">فضای کاری وجود ندارد یا مسیر آن یک پوشه نیست.</string>
+    <string name="workspace_is_empty">فضای کاری خالی است.</string>
+    <string name="workspace_no_errors_found">خطایی پیدا نشد.</string>
+    <string name="workspace_no_recent_changes">تغییر تازه‌ای وجود ندارد.</string>
+    <string name="workspace_recently_modified_files">فایل‌هایی که اخیراً تغییر کرده‌اند:
+%1$s</string>
+    <string name="workspace_error_get_changes">هنگام دریافت سوابق تغییرات استثنا رخ داد: %1$s</string>
+    <string name="workspace_error_get_recent_files">دریافت فهرست فایل‌های اخیراً ویرایش‌شده ناموفق بود.</string>
+    <string name="workspace_error_get_user_changes">دریافت سوابق تغییرات کاربر ناموفق بود.</string>
+    <string name="workspace_hours_ago">%1$d ساعت پیش</string>
+    <string name="workspace_minutes_ago">%1$d دقیقه پیش</string>
+    <string name="workspace_just_now">همین حالا</string>
+    <string name="workspace_file_time_ago">%1$s (%2$s)</string>
+    <string name="workspace_error_check_suggestions">دریافت پیشنهادهای فضای کاری ناموفق بود.</string>
+    <string name="workspace_error_generate_attachment">تولید پیوست فضای کاری ناموفق بود.</string>
+    <string name="workspace_error_invalid_path">مسیر فضای کاری وجود ندارد یا یک پوشه نیست: %1$s</string>
+    <string name="workspace_empty_description">فضای کاری پیکربندی نشده یا وجود ندارد.</string>
+    <string name="workspace_empty_errors">بررسی خطاها ممکن نیست.</string>
+    <string name="workspace_empty_changes">سابقه‌ای از تغییرات وجود ندارد.</string>
+    <string name="workspace_empty_suggestions">ابتدا مسیر فضای کاری را پیکربندی کنید.</string>
+    <string name="workspace_error_fetch_description">دریافت اطلاعات ناموفق بود: %1$s</string>
+    <string name="workspace_error_fetch_errors">بررسی خطاها ممکن نیست: %1$s</string>
+    <string name="workspace_error_fetch_changes">دریافت تغییرات ممکن نیست: %1$s</string>
+    <string name="workspace_error_fetch_suggestions">خطای سیستم؛ پیکربندی فضای کاری را بررسی کنید.</string>
+    <string name="workspace_project_blank_title">فضای کاری خالی</string>
+    <string name="workspace_project_blank_description">این یک فضای کاری خالی با ساختار پوشه‌ای پایه است. می‌توانید فایل .operit/config.json را برای تنظیم نوع پروژه، سرور و فرمان‌ها ویرایش کنید؛ از جمله server.enabled، preview.type، commands و موارد دیگر.</string>
+    <string name="workspace_project_web_title">پروژهٔ وب</string>
+    <string name="workspace_project_web_description">توسعهٔ وب با HTML/CSS/JavaScript و سرور محلی فعال</string>
+    <string name="workspace_project_node_title">پروژهٔ Node.js</string>
+    <string name="workspace_project_node_description">استفاده از npm برای مدیریت وابستگی‌ها؛ مناسب توسعهٔ بک‌اند و ابزارهای ساخت</string>
+    <string name="workspace_project_typescript_title">پروژهٔ TypeScript</string>
+    <string name="workspace_project_typescript_description">استفاده از pnpm و TypeScript برای ایمنی نوع و کامپایل بلادرنگ</string>
+    <string name="workspace_project_python_title">پروژهٔ Python</string>
+    <string name="workspace_project_python_description">پشتیبانی از محیط مجازی و مدیریت بسته‌های pip؛ مناسب تحلیل داده و توسعه</string>
+    <string name="workspace_project_java_title">پروژهٔ Java</string>
+    <string name="workspace_project_java_description">ساختار استاندارد پروژهٔ Gradle با پشتیبانی از ساخت، آزمایش و بسته‌بندی</string>
+    <string name="workspace_project_go_title">پروژهٔ Go</string>
+    <string name="workspace_project_go_description">برنامه‌نویسی هم‌زمان و پربازده با مدیریت وابستگی از طریق Go Modules</string>
+    <string name="workspace_project_office_title">اسناد اداری</string>
+    <string name="workspace_project_office_description">برای ویرایش اسناد، پردازش فایل‌ها و کارهای عمومی اداری</string>
+    <string name="workspace_project_android_title">پروژهٔ Android</string>
+    <string name="workspace_project_android_description">برای توسعهٔ اندروید همراه با میان‌برهای سریع وظایف Gradle</string>
+    <string name="workspace_project_flutter_title">پروژهٔ Flutter</string>
+    <string name="workspace_project_flutter_description">قالب برنامهٔ چندسکویی Flutter با ساختار پایه برای Android، iOS، وب و دسکتاپ</string>
+    <string name="workspace_preview">پیش‌نمایش</string>
+    <string name="workspace_close_menu">بستن منو</string>
+    <string name="workspace_open_menu">باز کردن منو</string>
+    <string name="workspace_unsaved">ذخیره‌نشده</string>
+    <string name="workspace_close">بستن</string>
+    <string name="workspace_close_preview">بستن پیش‌نمایش</string>
+    <string name="workspace_project_suffix">پروژه</string>
+    <string name="workspace_click_buttons_below">برای اجرای فرمان‌ها، دکمه‌های زیر را لمس کنید.</string>
+    <string name="workspace_no_commands_configured">فرمانی پیکربندی نشده است.
+
+می‌توانید پیکربندی دکمه‌های فرمان را در فایل .operit/config.json اضافه کنید.</string>
+    <string name="workspace_path_label">مسیر فضای کاری</string>
+    <string name="workspace_rename_action">تغییر نام فضای کاری</string>
+    <string name="workspace_rename_title">تغییر نام فضای کاری</string>
+    <string name="workspace_rename_hint">این کار هم عنوان گفتگوی فعلی و هم نام پوشهٔ فضای کاری را به‌روزرسانی می‌کند. نام جدید باید در میان فضاهای کاری مدیریت‌شده توسط برنامه یکتا باشد.</string>
+    <string name="workspace_rename_name_empty">نام نمی‌تواند خالی باشد.</string>
+    <string name="workspace_rename_name_invalid">نام نمی‌تواند شامل / یا \ باشد و نباید . یا .. باشد.</string>
+    <string name="workspace_rename_name_exists">فضای کاری دیگری با این نام وجود دارد. نام دیگری انتخاب کنید.</string>
+    <string name="workspace_rename_only_managed_supported">در حال حاضر فقط تغییر نام فضاهای کاری داخلی مدیریت‌شده توسط برنامه پشتیبانی می‌شود.</string>
+    <string name="workspace_rename_chat_missing">گفتگوی فعلی دیگر وجود ندارد؛ بنابراین فضای کاری قابل تغییر نام نیست.</string>
+    <string name="workspace_rename_failed">تغییر نام فضای کاری ناموفق بود.</string>
+    <string name="workspace_rename_success">نام فضای کاری به %1$s تغییر کرد.</string>
+    <string name="workspace_rename_save_first">پیش از تغییر نام فضای کاری، همهٔ فایل‌های ویرایش‌شده را ذخیره کنید.</string>
+    <string name="workspace_preview_button_label_browser">پیش‌نمایش مرورگر</string>
+    <string name="workspace_cmd_python_venv_create">ایجاد محیط مجازی</string>
+    <string name="workspace_cmd_python_venv_activate">فعال‌سازی محیط مجازی</string>
+    <string name="workspace_cmd_python_pip_install">نصب وابستگی‌ها</string>
+    <string name="workspace_cmd_python_pip_list">مشاهدهٔ بسته‌های نصب‌شده</string>
+    <string name="workspace_cmd_python_run">اجرای main.py</string>
+    <string name="workspace_cmd_java_gradle_init">راه‌اندازی Gradle Wrapper</string>
+    <string name="workspace_cmd_java_gradle_build">ساخت پروژه</string>
+    <string name="workspace_cmd_java_gradle_run">اجرای برنامه</string>
+    <string name="workspace_cmd_java_gradle_test">اجرای آزمایش‌ها</string>
+    <string name="workspace_cmd_java_gradle_jar">بسته‌بندی JAR</string>
+    <string name="workspace_cmd_java_gradle_clean">پاک کردن خروجی ساخت</string>
+    <string name="workspace_cmd_java_gradle_tasks">مشاهدهٔ همهٔ وظایف</string>
+    <string name="workspace_cmd_android_setup_env">راه‌اندازی محیط ساخت Android</string>
+    <string name="workspace_cmd_android_gradle_tasks">راه‌اندازی Gradle</string>
+    <string name="workspace_cmd_android_assemble_debug">ساخت APK اشکال‌زدایی</string>
+    <string name="workspace_cmd_android_assemble_release">ساخت APK انتشار</string>
+    <string name="workspace_cmd_android_install_debug">نصب APK اشکال‌زدایی</string>
+    <string name="workspace_cmd_android_share_release_apk">اشتراک‌گذاری APK انتشار</string>
+    <string name="workspace_cmd_android_lint">اجرای Lint</string>
+    <string name="workspace_cmd_android_test">اجرای آزمایش‌ها</string>
+    <string name="workspace_cmd_flutter_setup_env">راه‌اندازی محیط</string>
+    <string name="workspace_cmd_flutter_doctor">بررسی محیط Flutter</string>
+    <string name="workspace_cmd_flutter_pub_get">دریافت وابستگی‌ها</string>
+    <string name="workspace_cmd_flutter_run_web">شروع پیش‌نمایش وب</string>
+    <string name="workspace_cmd_flutter_analyze">تحلیل ایستا</string>
+</resources>
