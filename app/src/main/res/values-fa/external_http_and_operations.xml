@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="screen_title_external_http_chat_settings">فراخوانی‌های HTTP خارجی</string>
+    <string name="external_http_chat_enable">فعال‌سازی سرویس HTTP خارجی</string>
+    <string name="external_http_chat_enable_desc">سرویس HTTP خارجی را راه‌اندازی کرده و به 0.0.0.0 متصل می‌کند. یک درگاه مشترک هم برای API HTTP و هم برای رابط وب گفتگوی قابل‌دسترسی از مرورگر استفاده می‌شود.</string>
+    <string name="external_http_chat_port">درگاه شنود</string>
+    <string name="external_http_chat_port_desc">مقدار پیش‌فرض 8094 است. سرویس روی 0.0.0.0:PORT شنود می‌کند. اگر سرویس فعال باشد، ذخیرهٔ این مقدار باعث راه‌اندازی دوبارهٔ سرویس می‌شود.</string>
+    <string name="external_http_chat_save_port">ذخیرهٔ درگاه</string>
+    <string name="external_http_chat_port_saved">درگاه ذخیره شد.</string>
+    <string name="external_http_chat_invalid_port">درگاه نامعتبر است. عددی بین ۱ تا ۶۵۵۳۵ وارد کنید.</string>
+    <string name="external_http_chat_token">توکن Bearer</string>
+    <string name="external_http_chat_token_desc">هنگام نخستین فعال‌سازی به‌طور خودکار تولید می‌شود. کارخواه‌ها باید آن را در سرآیند Authorization ارسال کنند.</string>
+    <string name="external_http_chat_token_not_generated">هنوز تولید نشده است. ابتدا سرویس را فعال کنید.</string>
+    <string name="external_http_chat_copy_token">کپی توکن</string>
+    <string name="external_http_chat_reset_token">بازنشانی توکن</string>
+    <string name="external_http_chat_token_copied">توکن کپی شد.</string>
+    <string name="external_http_chat_token_reset">توکن بازنشانی و کپی شد.</string>
+    <string name="external_http_chat_status">وضعیت</string>
+    <string name="external_http_chat_status_running">در حال اجرا و شنود روی 0.0.0.0:%1$d</string>
+    <string name="external_http_chat_status_stopped">سرویس در حال اجرا نیست.</string>
+    <string name="external_http_chat_status_error">خطای سرویس: %1$s</string>
+    <string name="external_http_chat_web_title">ورودی Web Chat</string>
+    <string name="external_http_chat_web_desc">رابط وب گفتگو و API HTTP از یک درگاه مشترک استفاده می‌کنند. نشانی زیر را در مرورگر باز کنید و در نخستین دسترسی، توکن Bearer بالا را وارد کنید.</string>
+    <string name="external_http_chat_web_note">رابط وب از مسیر ریشهٔ / استفاده می‌کند. API HTTP همچنان در مسیر %1$s قرار دارد.</string>
+    <string name="external_http_chat_copy_web_url">کپی نشانی وب</string>
+    <string name="external_http_chat_web_url_copied">نشانی وب کپی شد.</string>
+    <string name="external_http_chat_access_urls">نشانی‌های شناسایی‌شدهٔ شبکهٔ محلی</string>
+    <string name="external_http_chat_bind_hint">سرویس روی 0.0.0.0:%1$d شنود می‌کند؛ یعنی درخواست‌ها را از همهٔ رابط‌های شبکه می‌پذیرد. نشانی‌های زیر فقط نشانی‌های IPv4 شناسایی‌شده در شبکهٔ محلی هستند که می‌توانید آن‌ها را کپی کنید.</string>
+    <string name="external_http_chat_no_lan_ip">هیچ نشانی IPv4 قابل‌استفاده‌ای در شبکهٔ محلی شناسایی نشد. سرویس همچنان روی 0.0.0.0 شنود می‌کند؛ اتصال را بررسی کنید یا از نشانی قابل‌دسترسی دیگری استفاده کنید.</string>
+    <string name="external_http_chat_sync_example">نمونهٔ درخواست همگام</string>
+    <string name="external_http_chat_async_example">نمونهٔ callback ناهمگام</string>
+    <string name="external_http_chat_health_example">نمونهٔ بررسی سلامت</string>
+    <string name="external_http_chat_intent_title">راهنمای فراخوانی Intent</string>
+    <string name="external_http_chat_intent_desc">ورودی Broadcast همچنان برای یکپارچه‌سازی برنامه‌های محلی، Tasker یا اشکال‌زدایی ADB در دسترس است.</string>
+    <string name="external_http_chat_intent_overview">HTTP و Intent از معنای پارامترهای یکسانی استفاده می‌کنند؛ فقط روش ورود متفاوت است.
+
+عمل درخواست: %1$s
+عمل پیش‌فرض نتیجه: %2$s
+
+پارامترهای اضافی مشترک: message, request_id, group, create_new_chat, chat_id, create_if_none, show_floating, return_tool_status, initial_mode, auto_exit_after_ms, stop_after, reply_action, reply_package
+
+پس از تکمیل، Operit نتیجهٔ موفقیت، chat_id، ai_response و error را از طریق Broadcast برمی‌گرداند. اگر نتیجه فقط باید به یک برنامه ارسال شود، reply_package را تنظیم کنید.</string>
+    <string name="external_http_chat_copy_example">کپی نمونه</string>
+    <string name="external_http_chat_example_copied">فرمان نمونه کپی شد.</string>
+    <string name="external_http_chat_service_enabled">سرویس فعال شد.</string>
+    <string name="external_http_chat_service_disabled">سرویس غیرفعال شد.</string>
+    <string name="external_http_chat_restart_service">راه‌اندازی دوبارهٔ سرویس</string>
+    <string name="external_http_chat_save_token">ذخیره</string>
+    <string name="external_http_chat_token_saved">توکن ذخیره شد.</string>
+    <string name="external_http_chat_token_length_error">طول توکن باید دست‌کم ۶ نویسه باشد.</string>
+    <string name="external_http_chat_a2a_title">رابط عامل A2A</string>
+    <string name="external_http_chat_a2a_desc">برای ارائهٔ JSON-RPC مطابق A2A 1.0، از همان درگاه شنود و توکن Bearer استفاده می‌کند. ابتدا نشانی Agent Card را در اختیار کارخواه A2A قرار دهید تا عامل را شناسایی کند.</string>
+    <string name="external_http_chat_a2a_agent_card">نشانی Agent Card</string>
+    <string name="external_http_chat_a2a_json_rpc">نشانی JSON-RPC</string>
+    <string name="external_http_chat_a2a_copy_agent_card">کپی Agent Card</string>
+    <string name="external_http_chat_a2a_copy_json_rpc">کپی JSON-RPC</string>
+    <string name="external_http_chat_a2a_url_copied">نشانی A2A کپی شد.</string>
+    <string name="operation_details">جزئیات عملیات</string>
+    <string name="path">مسیر</string>
+    <string name="from_node">از گره: %1$s</string>
+    <string name="operation_sequence">ترتیب عملیات</string>
+    <string name="verification_steps_optional">مراحل تأیید (اختیاری)</string>
+    <string name="selector_info">انتخابگر: %1$s</string>
+    <string name="position_info">موقعیت: (%1$s، %2$s)</string>
+    <string name="text_variable_info">متغیر متن: %1$s</string>
+    <string name="contains_sub_operations">شامل %1$d عملیات فرعی</string>
+    <string name="operation_type">نوع عملیات: %1$s</string>
+    <string name="input_text">متن ورودی</string>
+    <string name="speech_settings">تنظیمات گفتار</string>
+    <string name="speech_rate">سرعت گفتار: %1$sx</string>
+    <string name="speech_pitch">زیر و بمی صدا: %1$sx</string>
+    <string name="ui_debug_tool">ابزار اشکال‌زدایی رابط کاربری</string>
+    <string name="ui_debug_description">برای اجرای پنجرهٔ شناور و اشکال‌زدایی رابط کاربری، دکمهٔ گوشهٔ پایین سمت راست را لمس کنید.</string>
+    <string name="current_interface_analysis">تحلیل رابط فعلی</string>
+    <string name="page_nodes">گره‌های صفحهٔ %1$s</string>
+    <string name="no_page_nodes_found">گره‌ای برای صفحه پیدا نشد.</string>
+    <string name="type_info">نوع: %1$s</string>
+    <string name="control_info">اطلاعات کنترل</string>
+    <string name="current_activity_title">فعالیت فعلی</string>
+    <string name="dimensions">ابعاد: %1$d×%2$dpx</string>
+    <string name="ffmpeg_command">فرمان FFmpeg</string>
+    <string name="ffmpeg_template_note">توجه: هنگام استفاده از قالب‌ها، input.mp4 و output.mp4 را با مسیر واقعی فایل‌ها جایگزین کنید.</string>
+    <string name="ffmpeg_help">راهنمای FFmpeg</string>
+    <string name="ffmpeg_description">FFmpeg ابزاری قدرتمند برای پردازش صوت و ویدئو است. در این رابط می‌توانید فرمان‌های FFmpeg را مستقیماً اجرا کنید.</string>
+    <string name="check_video_size_error">بررسی اندازهٔ ویدئو ناموفق بود.</string>
+    <string name="cannot_read_image_file">خواندن فایل تصویر ممکن نیست: %1$s</string>
+    <string name="cannot_decode_bitmap_from_uri">رمزگشایی Bitmap از URI ممکن نیست.</string>
+    <string name="cannot_open_uri_input_stream">باز کردن جریان ورودی URI ممکن نیست.</string>
+    <string name="not_connected">متصل نیست</string>
+    <string name="mobile_data">دادهٔ تلفن همراه</string>
+    <string name="ethernet">اترنت</string>
+    <string name="other_network">سایر شبکه‌ها</string>
+</resources>
