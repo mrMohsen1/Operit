@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="shizuku_wizard_title">راهنمای راه‌اندازی Shizuku</string>
+    <string name="shizuku_wizard_update_title">راهنمای به‌روزرسانی Shizuku</string>
+    <string name="shizuku_wizard_step1">مرحلهٔ ۱: نصب برنامهٔ Shizuku</string>
+    <string name="shizuku_wizard_step2">مرحلهٔ ۲: شروع سرویس Shizuku</string>
+    <string name="shizuku_wizard_step3">مرحلهٔ ۳: اعطای مجوز Shizuku</string>
+    <string name="shizuku_wizard_completed">راه‌اندازی Shizuku کامل شد</string>
+    <string name="shizuku_wizard_install_message">Shizuku ابزاری است که بدون نیاز به روت، مجوزهای پیشرفته‌ای به برنامه‌ها می‌دهد. ابتدا باید این برنامه را نصب کنید.</string>
+    <string name="shizuku_wizard_install_bundled">نصب نسخهٔ همراه برنامه</string>
+    <string name="shizuku_wizard_start_message">Shizuku نصب شده است. اکنون باید سرویس Shizuku را شروع کنید. یکی از روش‌های زیر را دنبال کنید:</string>
+    <string name="shizuku_wizard_method1_title">روش ۱: شروع از داخل برنامه (پیشنهادی)</string>
+    <string name="shizuku_wizard_method1_steps">۱. دکمهٔ «باز کردن Shizuku» را در پایین لمس کنید.
+۲. در برنامهٔ Shizuku گزینهٔ «Start via Wireless Debugging» را انتخاب کنید.
+۳. دستورالعمل‌ها را برای فعال‌سازی «Developer Options» و «Wireless Debugging» دنبال کنید.
+۴. به Shizuku اجازه دهید از مجوزهای اشکال‌زدایی بی‌سیم استفاده کند.</string>
+    <string name="shizuku_wizard_method2_title">روش ۲: شروع از طریق USB</string>
+    <string name="shizuku_wizard_method2_steps">۱. ابزارهای ADB را روی رایانه نصب کنید.
+۲. تلفن را از طریق USB به رایانه متصل کنید.
+۳. فرمان زیر را در خط فرمان رایانه اجرا کنید:
+   adb shell sh /sdcard/Android/data/moe.shizuku.privileged.api/files/start.sh</string>
+    <string name="shizuku_wizard_open_shizuku">باز کردن Shizuku</string>
+    <string name="shizuku_wizard_permission_message">سرویس Shizuku در حال اجراست. اکنون باید به این برنامه مجوز بدهید. دکمهٔ زیر را لمس کنید و در پنجره‌ای که ظاهر می‌شود گزینهٔ «اجازه دادن» را انتخاب کنید.</string>
+    <string name="shizuku_wizard_permission_notice">توجه: اگر پنجرهٔ تأیید مجوز را نمی‌بینید، موارد زیر را بررسی کنید:</string>
+    <string name="shizuku_wizard_permission_notice_details">۱. مطمئن شوید سرویس Shizuku در حال اجراست.
+۲. سرویس Shizuku را دوباره راه‌اندازی کنید.
+۳. مطمئن شوید مجوز نمایش روی برنامه‌های دیگر را فعال کرده‌اید.</string>
+    <string name="shizuku_wizard_grant_permission">اعطای مجوز Shizuku</string>
+    <string name="shizuku_wizard_success_message">تبریک! راه‌اندازی Shizuku کامل شده است. اکنون می‌توانید از قابلیت‌های نیازمند مجوز اشکال‌زدایی استفاده کنید.</string>
+    <string name="shizuku_wizard_update_available">نسخهٔ جدید موجود است</string>
+    <string name="shizuku_wizard_update_message">نسخهٔ جدیدتری از Shizuku در برنامه قرار داده شده است. برای سازگاری و قابلیت‌های بهتر، به‌روزرسانی را پیشنهاد می‌کنیم.</string>
+    <string name="shizuku_wizard_current_version">نسخهٔ فعلی: %1$s</string>
+    <string name="shizuku_wizard_latest_version">آخرین نسخه: %1$s</string>
+    <string name="shizuku_wizard_update">به‌روزرسانی Shizuku</string>
+    <string name="termux_wizard_title">راهنمای راه‌اندازی Termux</string>
+    <string name="termux_wizard_step1">مرحلهٔ ۱: نصب Termux</string>
+    <string name="termux_wizard_step2">مرحلهٔ ۲: اعطای مجوز به Termux</string>
+    <string name="termux_wizard_step3">مرحلهٔ ۳: اجرای Termux</string>
+    <string name="termux_wizard_step4">مرحلهٔ ۴: مستثنا کردن از بهینه‌سازی باتری</string>
+    <string name="termux_wizard_step5">مرحلهٔ ۵: پیکربندی آینهٔ Tuna</string>
+    <string name="termux_wizard_step6">مرحلهٔ ۶: نصب محیط Python</string>
+    <string name="termux_wizard_step7">مرحلهٔ ۷: نصب مدیر بستهٔ UV</string>
+    <string name="termux_wizard_step8">مرحلهٔ ۸: نصب محیط Node.js</string>
+    <string name="termux_wizard_completed">راه‌اندازی Termux کامل شد</string>
+    <string name="termux_wizard_reinstall_auth">اعطای دوبارهٔ مجوز</string>
+    <string name="termux_wizard_install_message">Termux یک شبیه‌ساز ترمینال قدرتمند است که امکان استفاده از ابزارهای مختلف خط فرمان را فراهم می‌کند. ابتدا باید این برنامه را نصب کنید.</string>
+    <string name="termux_wizard_install_note">پس از نصب، برای نخستین بار Termux را باز کنید و منتظر بمانید تا راه‌اندازی اولیه کامل شود. سپس به این برنامه بازگردید و مرحلهٔ اعطای مجوز را تکمیل کنید.</string>
+    <string name="termux_wizard_install">نصب Termux</string>
+    <string name="termux_wizard_auth_message">Termux نصب شده است. اکنون باید مجوزهای لازم را به آن بدهید تا بتوانیم فرمان‌ها را اجرا کنیم.</string>
+    <string name="termux_wizard_auth_note">پیش از اعطای مجوز، مطمئن شوید:</string>
+    <string name="termux_wizard_auth_note_details">۱. Termux نصب شده و دست‌کم یک بار باز شده باشد.
+۲. برای تکمیل اعطای مجوز، دکمهٔ «بررسی و اعطای مجوز» را لمس کنید.</string>
+    <string name="chat_shared_file_target_new_chat_hint">گفتگوی جدیدی بسازید و این فایل‌ها را به آن پیوست کنید.</string>
+    <string name="chat_shared_text_target_new_chat_hint">گفتگوی جدیدی بسازید و متن را در کادر ورودی آن قرار دهید.</string>
+</resources>
