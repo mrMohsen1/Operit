@@ -3,7 +3,7 @@
 </h1>
 
 <div align="center">
-  <a href="README.zh-CN.md">中文</a> | <span>English</span>
+  <a href="README.zh-CN.md">中文</a> | <a href="README.fa-IR.md">فارسی</a> | <span>English</span>
   <br>
   <img src="https://img.shields.io/github/last-commit/AAswordman/Operit" alt="Last Commit">
   <img src="https://img.shields.io/badge/Platform-Android_8.0%2B-brightgreen.svg" alt="Platform">
