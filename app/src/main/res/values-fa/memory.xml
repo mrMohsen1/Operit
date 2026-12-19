@@ -158,5 +158,5 @@
     <string name="memory_search_hint2">جست‌وجوی خاطره‌ها</string>
     <string name="memory_analysis_solution">راه‌حل:</string>
     <string name="memory_analysis_history">تاریخچه:</string>
-    <string name="memory_tool_result_pruned">&amp;lt;tool_result %1$s&amp;gt;[...نتیجهٔ ابزار حذف شده است...]&amp;lt;/tool_result&amp;gt;</string>
+    <string name="memory_tool_result_pruned">&lt;tool_result %1$s&amp;gt;[...نتیجهٔ ابزار حذف شده است...]&lt;/tool_result&gt;</string>
 </resources>
