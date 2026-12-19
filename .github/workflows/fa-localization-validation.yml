@@ -1,0 +1,42 @@
+name: Persian Localization Validation
+
+on:
+  push:
+    branches:
+      - feature/fa-IR-localization
+  pull_request:
+    branches:
+      - main
+    paths:
+      - "app/src/main/res/**"
+      - "ci/script/check_localizations.py"
+      - "ci/test/test_localizations.py"
+      - ".github/workflows/fa-localization-validation.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  localization:
+    name: Validate Persian Android resources
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository history
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Fetch base branch
+        run: git fetch origin main
+
+      - name: Validate localization resources
+        run: python3 ci/script/check_localizations.py --base origin/main --candidate HEAD
+
+      - name: Run localization unit tests
+        run: python3 -m unittest discover -s ci/test -p "test_localizations.py"
