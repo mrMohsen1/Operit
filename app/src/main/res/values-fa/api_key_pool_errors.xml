@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="api_key_pool_empty">هنوز کلیدی اضافه نشده است.</string>
+    <string name="api_key_pool_test_failed">آزمایش کلید API ناموفق بود: %1$s</string>
+</resources>
