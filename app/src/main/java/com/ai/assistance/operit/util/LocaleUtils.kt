@@ -19,6 +19,7 @@ object LocaleUtils {
         const val AUTO = "system"
         const val CHINESE = "zh"
         const val ENGLISH = "en"
+        const val PERSIAN = "fa"
         const val JAPANESE = "ja"
         const val KOREAN = "ko"
         const val SPANISH = "es"
@@ -44,6 +45,7 @@ object LocaleUtils {
                     Language(LanguageCodes.AUTO, "Follow system", "跟随系统"),
                     Language(LanguageCodes.CHINESE, "Chinese", "中文"),
                     Language(LanguageCodes.ENGLISH, "English", "English"),
+                    Language(LanguageCodes.PERSIAN, "Persian", "فارسی"),
                     Language(LanguageCodes.JAPANESE, "Japanese", "日本語"),
                     Language(LanguageCodes.KOREAN, "Korean", "한국어"),
                     Language(LanguageCodes.SPANISH, "Spanish", "Español"),
@@ -95,7 +97,10 @@ object LocaleUtils {
      * 日本語で未翻訳の項目は英語リソースを使用し、中国語の既定リソースを表示しない。
      */
     fun createCompatLocaleList(locale: Locale): LocaleListCompat {
-        return if (locale.language.equals(LanguageCodes.JAPANESE, ignoreCase = true)) {
+        return if (
+            locale.language.equals(LanguageCodes.JAPANESE, ignoreCase = true) ||
+                locale.language.equals(LanguageCodes.PERSIAN, ignoreCase = true)
+        ) {
             LocaleListCompat.forLanguageTags("${locale.toLanguageTag()},${LanguageCodes.ENGLISH}")
         } else {
             LocaleListCompat.create(locale)
@@ -103,7 +108,10 @@ object LocaleUtils {
     }
 
     fun createPlatformLocaleList(locale: Locale): LocaleList {
-        return if (locale.language.equals(LanguageCodes.JAPANESE, ignoreCase = true)) {
+        return if (
+            locale.language.equals(LanguageCodes.JAPANESE, ignoreCase = true) ||
+                locale.language.equals(LanguageCodes.PERSIAN, ignoreCase = true)
+        ) {
             LocaleList(locale, Locale.ENGLISH)
         } else {
             LocaleList(locale)
