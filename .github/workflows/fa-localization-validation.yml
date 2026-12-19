@@ -39,6 +39,10 @@ jobs:
       - name: Fetch base branch
         run: git fetch origin main
 
+      - name: Check patch whitespace
+        run: git diff --check origin/main...HEAD
+      - name: Compile localization checker
+        run: python3 -m py_compile ci/script/check_persian_localization.py
       - name: Validate localization resources
         run: python3 ci/script/check_localizations.py --base origin/main --candidate HEAD
 
