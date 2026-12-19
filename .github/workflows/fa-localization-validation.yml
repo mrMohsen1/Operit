@@ -14,6 +14,10 @@ on:
       - ".github/workflows/fa-localization-validation.yml"
   workflow_dispatch:
 
+concurrency:
+  group: fa-localization-${{ github.ref }}
+  cancel-in-progress: true
+
 permissions:
   contents: read
 
