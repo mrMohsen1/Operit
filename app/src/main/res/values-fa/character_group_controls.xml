@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="character_cards">کارت‌های شخصیت</string>
+    <string name="character_card_name">نام کارت شخصیت</string>
+    <string name="character_card_description">توضیحات کارت شخصیت</string>
+</resources>
