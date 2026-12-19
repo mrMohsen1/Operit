@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="backup_export">خروجی گرفتن از نسخهٔ پشتیبان</string>
+    <string name="backup_import">وارد کردن نسخهٔ پشتیبان</string>
+</resources>
