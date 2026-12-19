@@ -219,6 +219,8 @@ back
 back_to_list
 background_image_access_failed
 background_image_migrated
+backup_export
+backup_import
 backup_location
 basic_http_group
 basic_permissions
