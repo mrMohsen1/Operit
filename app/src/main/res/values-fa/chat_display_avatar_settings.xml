@@ -56,7 +56,7 @@
     <string name="chat_style_bubble_image_saved">تصویر حباب ذخیره شد.</string>
     <string name="display_options_title">گزینه‌های نمایش</string>
     <string name="show_thinking_process">نمایش فرایند تفکر</string>
-    <string name="show_thinking_process_desc">نمایان بودن برچسب‌های &amp;lt;think&amp;gt; در پاسخ‌های هوش مصنوعی را تغییر دهید.</string>
+    <string name="show_thinking_process_desc">نمایان بودن برچسب‌های &lt;think&gt; در پاسخ‌های هوش مصنوعی را تغییر دهید.</string>
     <string name="show_status_tags">نمایش برچسب‌های وضعیت</string>
     <string name="show_status_tags_desc">نمایان بودن برچسب‌های تکمیل وظیفه و انتظار را تغییر دهید.</string>
     <string name="show_input_processing_status">نمایش وضعیت پردازش ورودی</string>
