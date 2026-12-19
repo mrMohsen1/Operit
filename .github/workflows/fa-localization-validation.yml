@@ -42,5 +42,7 @@ jobs:
       - name: Validate localization resources
         run: python3 ci/script/check_localizations.py --base origin/main --candidate HEAD
 
+      - name: Report Persian localization coverage
+        run: python3 ci/script/check_persian_localization.py
       - name: Run localization unit tests
         run: python3 -m unittest discover -s ci/test -p "test_localizations.py"
