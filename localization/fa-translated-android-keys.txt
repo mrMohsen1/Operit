@@ -104,6 +104,8 @@ api_endpoint_placeholder
 api_key
 api_key_placeholder_custom
 api_key_placeholder_default
+api_key_pool_empty
+api_key_pool_test_failed
 api_provider
 api_settings
 api_settings_saved
