@@ -139,6 +139,9 @@ def main() -> int:
 
     if missing:
         notes.append("Untranslated keys use Android locale fallback (English where available).")
+        notes.append("Missing English keys: " + ", ".join(missing))
+    if unknown:
+        notes.append("Unknown Persian keys: " + ", ".join(unknown))
     for note in notes:
         print(f"NOTE: {note}")
 
