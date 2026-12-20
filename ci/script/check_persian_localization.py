@@ -74,6 +74,8 @@ def main() -> int:
         errors.append("Persian keys absent from English source: " + ", ".join(unknown[:40]))
 
     missing = sorted(set(english) - set(persian))
+    if "logcat_mediastore_save_failed" in set(english) or "logcat_mediastore_save_failed" in set(persian):
+        notes.append(f"DEBUG logcat membership: english={'logcat_mediastore_save_failed' in english}, persian={'logcat_mediastore_save_failed' in persian}")
     placeholder_mismatches: list[str] = []
     type_mismatches: list[str] = []
     for key in sorted(set(english) & set(persian)):
