@@ -44,13 +44,13 @@
     <string name="codex_direct_media_processing_desc">ارسال مستقیم تصاویر و فایل‌های PDF به Codex</string>
     <string name="codex_quota_five_hour">۵ ساعت گذشته</string>
     <string name="codex_quota_seven_day">۷ روز گذشته</string>
-    <string name="codex_quota_remaining">%1$d٪ باقی‌مانده</string>
+    <string name="codex_quota_remaining">%1$d%% باقی‌مانده</string>
     <string name="codex_quota_no_data">داده‌ای وجود ندارد</string>
     <string name="codex_usage_refresh">تازه‌سازی میزان استفاده از Codex</string>
     <string name="codex_usage_unavailable">اطلاعات میزان استفاده موقتاً در دسترس نیست.</string>
     <string name="codex_reset_after_days">بازنشانی تا %1$d روز دیگر</string>
     <string name="codex_reset_after_clock">بازنشانی تا %1$02d:%2$02d دیگر</string>
-    <string name="conversation_media_file_link"><link type="file" id="%1$s" filename="%2$s">فایل PDF</link></string>
+    <string name="conversation_media_file_link">&lt;link type=&quot;file&quot; id=&quot;%1$s&quot; filename=&quot;%2$s&quot;&gt;فایل PDF&lt;/link&gt;</string>
     <string name="thinking_config_title">پیکربندی تفکر</string>
     <string name="thinking_config_subtitle">پارامترهای تفکر بر اساس ترتیب قواعد تطبیق داده می‌شوند؛ نخستین قاعدهٔ منطبق اعمال خواهد شد.</string>
     <string name="thinking_config_rule_order_hint">قواعد از بالا به پایین بررسی می‌شوند؛ نخستین قاعدهٔ فعال و منطبق اعمال می‌شود. برای تغییر ترتیب، از پیکان‌های سمت راست هر قاعده استفاده کنید.</string>
