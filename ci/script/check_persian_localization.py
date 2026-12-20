@@ -74,8 +74,6 @@ def main() -> int:
         errors.append("Persian keys absent from English source: " + ", ".join(unknown[:40]))
 
     missing = sorted(set(english) - set(persian))
-    if "logcat_mediastore_save_failed" in set(english) or "logcat_mediastore_save_failed" in set(persian):
-        notes.append(f"DEBUG logcat membership: english={'logcat_mediastore_save_failed' in english}, persian={'logcat_mediastore_save_failed' in persian}")
     placeholder_mismatches: list[str] = []
     type_mismatches: list[str] = []
     for key in sorted(set(english) & set(persian)):
@@ -142,8 +140,6 @@ def main() -> int:
     if missing:
         notes.append("Untranslated keys use Android locale fallback (English where available).")
         notes.append("Missing English keys: " + ", ".join(missing))
-        notes.append("Missing keys repr: " + repr(missing))
-        notes.append("Missing key codepoints: " + repr([[hex(ord(ch)) for ch in key] for key in missing]))
     if unknown:
         notes.append("Unknown Persian keys: " + ", ".join(unknown))
     for note in notes:
