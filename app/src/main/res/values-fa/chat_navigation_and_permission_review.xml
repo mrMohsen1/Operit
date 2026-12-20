@@ -28,7 +28,7 @@
     <string name="chat_records_label">گفتگوها</string>
     <string name="chat_not_bound_to_workspace">گفتگوی فعلی به فضای کاری متصل نیست.</string>
     <string name="chat_message_token_stats_compact">توکن: %1$d ↑ %3$d (حافظهٔ نهان: %2$d) ↓ %4$d (برخورد: %5$s)</string>
-    <string name="chat_message_timing_stats_compact">مصرف: %1$s (اولین خروجی: %2$s)</string>
+    <string name="chat_message_timing_stats_compact">مصرف: %1$s (اولین پاسخ: %2$s، خروجی: %3$s)</string>
     <string name="chat_message_token_speed_compact">%1$s توکن بر ثانیه</string>
     <string name="chat_message_timestamp_compact">زمان: %1$s</string>
     <string name="action_assign_to_card">اختصاص به کارت</string>
