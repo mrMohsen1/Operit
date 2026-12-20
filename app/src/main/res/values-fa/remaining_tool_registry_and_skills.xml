@@ -12,6 +12,7 @@
     <string name="logcat_saved_to">گزارش‌ها در این مسیر ذخیره شدند: %1$s</string>
     <string name="logcat_cannot_create_file">ذخیره ناموفق بود: ایجاد فایل ممکن نیست؛ احتمالاً مجوزهای حافظه کافی نیستند.</string>
     <string name="logcat_cannot_open_output_stream">باز کردن جریان خروجی ممکن نیست</string>
+    <string name="logcat_mediastore_save_failed">ذخیره در MediaStore ناموفق بود: %1$s</string>
     <string name="logcat_cannot_create_download_dir">ایجاد پوشهٔ دانلود ممکن نیست</string>
     <string name="logcat_cannot_create_operit_dir">ایجاد پوشهٔ Operit ممکن نیست</string>
     <string name="logcat_file_create_failed">ایجاد فایل ناموفق بود یا فایل خالی است</string>
