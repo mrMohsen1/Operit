@@ -5943,7 +5943,7 @@ logcat_unknown_error
 logcat_saved_to
 logcat_cannot_create_file
 logcat_cannot_open_output_stream
-logcat_mediastore_save_failed
+logcat_mediestore_save_failed
 logcat_cannot_create_download_dir
 logcat_cannot_create_operit_dir
 logcat_file_create_failed
