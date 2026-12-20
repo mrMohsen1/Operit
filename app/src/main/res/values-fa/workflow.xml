@@ -300,13 +300,13 @@
     <string name="workflow_error_schedule_failed">زمان‌بندی گردش‌کار ناموفق بود.</string>
     <string name="workflow_error_cancel_schedule_failed">لغو زمان‌بندی ناموفق بود.</string>
     <string name="workflow_skip">رد کردن</string>
-    <string name="workflow_condition_type_mismatch">نوع شرط مطابقت ندارد: چپ='%1$s'، راست='%2$s'</string>
+    <string name="workflow_condition_type_mismatch">نوع شرط مطابقت ندارد: چپ=«%1$s»، راست=«%2$s»</string>
     <string name="workflow_condition_not_met">شرط برقرار نیست.</string>
     <string name="workflow_node_execute_exception">استثنا هنگام اجرای گره: %1$s</string>
     <string name="workflow_non_execution_node">گرهٔ غیر اجرایی</string>
     <string name="workflow_node_no_action_type">برای گرهٔ %1$s مقدار actionType پیکربندی نشده است.</string>
     <string name="workflow_unknown_error">خطای ناشناخته</string>
-    <string name="workflow_in_list_type_mismatch">نوع فهرست IN مطابقت ندارد: سمت راست شامل مقادیر عددی و غیرعددی است: '%1$s'</string>
+    <string name="workflow_in_list_type_mismatch">نوع فهرست IN مطابقت ندارد: سمت راست شامل مقادیر عددی و غیرعددی است: «%1$s»</string>
     <string name="workflow_log_start_execution">شروع اجرای گردش‌کار: %1$s (%2$s)</string>
     <string name="workflow_log_runtime_initialization_failed">راه‌اندازی محیط اجرای گردش‌کار ناموفق بود: %1$s</string>
     <string name="workflow_log_startup_failed">راه‌اندازی گردش‌کار ناموفق بود: %1$s</string>
@@ -333,7 +333,7 @@
     <string name="workflow_log_node_exception">استثنا هنگام اجرای گره: %1$s</string>
     <string name="workflow_error_referenced_node_failed">اجرای گرهٔ مرجع %1$s ناموفق بود.</string>
     <string name="workflow_error_referenced_node_not_completed">اجرای گرهٔ مرجع %1$s هنوز کامل نشده است.</string>
-    <string name="workflow_error_fixed_value_must_be_int">مقدار ثابت باید عدد صحیح باشد: '%1$s'</string>
+    <string name="workflow_error_fixed_value_must_be_int">مقدار ثابت باید عدد صحیح باشد: «%1$s»</string>
     <string name="workflow_node_execution_exception">استثنا هنگام اجرای گره: %1$s</string>
     <string name="workflow_non_execute_node">گرهٔ غیر اجرایی</string>
     <string name="workflow_node_no_action">برای این گره actionType پیکربندی نشده است.</string>
