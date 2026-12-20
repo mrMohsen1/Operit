@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="conversation_media_image_link"><link type="image" id="%1$s">تصویر</link></string>
-    <string name="conversation_media_audio_link"><link type="audio" id="%1$s">صدا</link></string>
-    <string name="conversation_media_video_link"><link type="video" id="%1$s">ویدئو</link></string>
+    <string name="conversation_media_image_link">&lt;link type=&quot;image&quot; id=&quot;%1$s&quot;&gt;تصویر&lt;/link&gt;</string>
+    <string name="conversation_media_audio_link">&lt;link type=&quot;audio&quot; id=&quot;%1$s&quot;&gt;صدا&lt;/link&gt;</string>
+    <string name="conversation_media_video_link">&lt;link type=&quot;video&quot; id=&quot;%1$s&quot;&gt;ویدئو&lt;/link&gt;</string>
     <string name="date_format_pattern">dd MMMM yyyy</string>
     <string name="pathfinder_start_equals_target">وضعیت آغاز همان وضعیت مقصد است</string>
     <string name="pathfinder_found_path">مسیر با استفاده از الگوریتم %1$s پیدا شد</string>
