@@ -136,8 +136,8 @@
     <string name="tts_accessibility_note">توجه: برای استفادهٔ نخست، سرویس دسترس‌پذیری باید در تنظیمات سیستم فعال باشد.</string>
     <string name="tts_input_empty">لطفاً متنی را برای تبدیل به گفتار وارد کنید.</string>
     <string name="tts_debug_service_type">نوع سرویس: %s</string>
-    <string name="tts_debug_params">پارامترهای درخواست: متن='%1$s'، سرعت=%2$sx، زیر و بمی=%3$sx</string>
-    <string name="tts_debug_params_with_service">پارامترهای درخواست: متن='%1$s'، سرعت=%2$sx، زیر و بمی=%3$sx
+    <string name="tts_debug_params">پارامترهای درخواست: متن=«%1$s»، سرعت=%2$sx، زیر و بمی=%3$sx</string>
+    <string name="tts_debug_params_with_service">پارامترهای درخواست: متن=«%1$s»، سرعت=%2$sx، زیر و بمی=%3$sx
 نوع سرویس: %4$s</string>
     <string name="tts_init_error_details">روش راه‌اندازی سرویس مقدار false برگرداند، اما هیچ استثنایی رخ نداد.</string>
     <string name="tts_speak_error_details">سرویس TTS وضعیت ناموفق برگرداند؛ پیکربندی و اتصال شبکه را بررسی کنید.</string>
