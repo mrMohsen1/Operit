@@ -17,7 +17,7 @@ LOCALE_CONFIG = RES / "xml/locales_config.xml"
 LOCALE_UTILS = ROOT / "app/src/main/java/com/ai/assistance/operit/util/LocaleUtils.kt"
 MANIFEST = ROOT / "localization/fa-translated-android-keys.txt"
 ANDROID_NAME = "{http://schemas.android.com/apk/res/android}name"
-PLACEHOLDER = re.compile(r"%(?:\d+\$)?[-+# 0,(<]*\d*(?:\.\d+)?[a-zA-Z]|\{[A-Za-z0-9_]+\}")
+PLACEHOLDER = re.compile(r"(?<!%)%(?!%)(?:\d+\$)?[-+# 0,(<]*\d*(?:\.\d+)?[a-zA-Z]|\{[A-Za-z0-9_]+\}")
 
 
 def resource_map(path: Path) -> dict[str, tuple[str, str]]:
