@@ -1098,6 +1098,7 @@ class ConversationService(
         val targetLanguage = when (currentLanguage) {
             LocaleUtils.LanguageCodes.CHINESE -> context.getString(R.string.conversation_language_chinese)
             LocaleUtils.LanguageCodes.ENGLISH -> "English"
+            LocaleUtils.LanguageCodes.PERSIAN -> "Persian"
             LocaleUtils.LanguageCodes.JAPANESE -> "Japanese"
             LocaleUtils.LanguageCodes.KOREAN -> "Korean"
             LocaleUtils.LanguageCodes.SPANISH -> "Spanish"
